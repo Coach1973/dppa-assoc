@@ -258,7 +258,7 @@ footer a{color:var(--gold2)}
   <div class="grid two">
     <div class="rise">
       <div class="eyebrow">ABOUT DPPA · 認識協會</div>
-      <h2>讓每一件台灣產品，<br>都有一張世界讀得懂的護照</h2>
+      <h2>讓每一件台灣產品，<br>都有一張世界<br>讀得懂的<span class="nw">護照</span></h2>
       <p class="lead" style="margin-top:20px">數位產品護照管理協會（Digital Product Passport Management Association, DPPA，籌備中）於 <span class="nw">2026 年 10 月 1 日</span>在台灣經濟研究院舉辦發起人共識交流會，集結半導體、紡織、自行車、照明、機械設備、節能、資訊系統、國際驗證、顧問服務及研究法人等領域近 <span class="nw">30 位</span>企業與機構代表，共同討論台灣 DPP 產業生態系的建構方向。歐盟《永續產品生態化設計法規》（ESPR）把數位產品護照（DPP）列為產品進入歐洲市場的通行證：材料、碳足跡、維修與回收資訊，都要能被掃描、被驗證、被跨系統交換。</p>
       <p>台灣是全球供應鏈不可或缺的節點，卻長期在標準制定桌外被動接單。協會的成立，就是要把台灣的產業聲音帶上桌：對內整合九大產業委員會與六個專案小組，對外連結歐盟機構、標準組織與技術夥伴，讓企業在法規生效前就準備好，而不是生效後才追趕。</p>
       <p><strong>我們的使命——永續合規、供應鏈治理、數據共生。</strong><br>Sustainable compliance · Supply-chain governance · Data symbiosis.</p>
@@ -750,6 +750,13 @@ watchHeavy($("#globe"),"globe");watchHeavy($("#trail"),"trail");
    ctx.beginPath();ctx.arc(p.x,p.y,3.2*p.life,0,7);
    ctx.fillStyle="rgba(217,185,106,"+(p.life*.85)+")";ctx.fill()})})()})();
 
+/* 21 不留孤字：標題最後兩字包 nowrap，行尾不落單字 */
+$$("h1,h2,h3").forEach(function(h){
+ var nodes=[];(function walk(n){n.childNodes.forEach(function(c){if(c.nodeType===3&&c.textContent.trim())nodes.push(c);else if(c.nodeType===1&&c.tagName!=="BR")walk(c)})})(h);
+ if(!nodes.length)return;var last=nodes[nodes.length-1],t=last.textContent;
+ if(t.trim().length>=4){var tail=t.slice(-2);last.textContent=t.slice(0,-2);
+  var sp=document.createElement("span");sp.className="nw";sp.textContent=tail;
+  last.parentNode.insertBefore(sp,last.nextSibling)}});
 route();
 })();
 </script>

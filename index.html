@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<!-- 判定：C 協會官網（數位產品護照管理協會 DPPA Taiwan）＋研討會獨立頁 #seminar -->
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>數位產品護照管理協會 DPPA Taiwan｜連結台灣與歐盟，接軌 DPP 新時代</title>
+<meta name="description" content="數位產品護照管理協會（DPPA Taiwan）：連結台灣與歐盟，接軌 DPP 新時代。協助台灣供應鏈因應歐盟 ESPR、電池護照與 DPP 標準，把合規變成競爭力。">
+<meta property="og:title" content="數位產品護照管理協會 DPPA Taiwan">
+<meta property="og:description" content="連結台灣與歐盟，接軌 DPP 新時代。Connecting Taiwan with the EU in the DPP era.">
+<meta property="og:image" content="images/IMG-001.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#17352b;--deep:#0c2a20;--deep2:#123a2c;--gold:#b08a3e;--gold2:#d9b96a;--cream:#f7f2e6;--paper:#fdfaf2;--mut:#4c5f55;--line:#e3d9c2;--card:#ffffff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}section{scroll-margin-top:96px}
+body{margin:0;font-family:"Noto Sans TC",sans-serif;font-size:22px;line-height:1.75;color:var(--ink);background:var(--paper);overflow-x:clip;word-break:keep-all;line-break:strict;overflow-wrap:break-word}
+h1,h2,h3,.serif{font-family:"Noto Serif TC",serif;line-height:1.35;margin:0}
+p{margin:0 0 1em}
+a{color:var(--deep2)}
+img{max-width:100%;display:block}
+.nw{white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative}
+.eyebrow{font-size:20px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:14px}
+h2{font-size:clamp(34px,4.6vw,54px);font-weight:900;color:var(--deep)}
+.lead{font-size:24px;color:var(--mut);max-width:52em}
+.btn{display:inline-block;padding:16px 34px;border-radius:999px;font-size:22px;font-weight:700;text-decoration:none;border:2px solid var(--gold);cursor:pointer;font-family:inherit}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#fff}
+.btn-ghost{background:transparent;color:#fff;border-color:#ffffffaa}
+.btn-dark{background:var(--deep);color:#fff;border-color:var(--deep)}
+.grid{display:grid;gap:26px}
+.card{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:32px;box-shadow:0 14px 36px rgba(12,42,32,.08)}
+.card h3{color:var(--deep);font-size:28px;margin-bottom:10px}
+.card p,.card li{color:var(--mut)}
+/* 頂欄 */
+header{position:fixed;inset:0 0 auto 0;z-index:90;background:rgba(12,42,32,.94);backdrop-filter:blur(10px);color:#fff}
+.nav{display:flex;align-items:center;gap:22px;max-width:1320px;margin:0 auto;padding:12px 24px}
+.brand{display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none;font-weight:900;font-size:24px;white-space:nowrap}
+.brand img{height:52px;width:auto;background:#fff;border-radius:10px;padding:4px}
+.brand small{display:block;font-size:20px;font-weight:500;color:var(--gold2);letter-spacing:.14em}
+.menu{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
+.menu a{color:#f3ecd9;text-decoration:none;font-size:21px;font-weight:700;padding:10px 14px;border-radius:999px}
+.menu a:hover{background:#ffffff22;color:#fff}
+.menu a.sem{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#fff}
+.burger{display:none;margin-left:auto;background:none;border:2px solid #ffffff88;color:#fff;border-radius:12px;font-size:26px;padding:6px 16px;cursor:pointer}
+@media(max-width:1020px){.menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--deep);flex-direction:column;padding:16px 24px}.menu.open{display:flex}.burger{display:block}}
+/* 取景器 13 */
+#finder{position:fixed;inset:0;z-index:200;background:var(--deep);color:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;text-align:center;padding:24px;transition:opacity .6s}
+#finder.hide{opacity:0;pointer-events:none}
+#finder .frame{border:2px solid var(--gold2);border-radius:26px;padding:44px 54px;max-width:760px}
+#finder h2{color:#fff}
+#finder button{background:none;border:2px solid #ffffff88;color:#fff;border-radius:999px;padding:10px 30px;font-size:21px;cursor:pointer;font-family:inherit}
+/* Hero */
+.hero{min-height:100svh;display:flex;align-items:center;color:#fff;padding:150px 0 90px;overflow:hidden;background:var(--deep)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(100deg,rgba(8,32,24,.94) 30%,rgba(8,32,24,.45) 75%)}
+#globe{position:absolute;right:-120px;top:50%;transform:translateY(-50%);width:min(760px,90vw);height:min(760px,90vw);opacity:.9;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(42px,6.4vw,84px);font-weight:900;color:#fff}
+.hero .en{font-size:clamp(21px,2.4vw,28px);letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);font-weight:700;margin:18px 0}
+.hero .claim{font-size:clamp(28px,3.6vw,44px);font-family:"Noto Serif TC",serif;font-weight:700;color:#fff;min-height:1.5em}
+.hero .sub{color:#e9e2cd;max-width:44em;font-size:23px}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px}
+.sem-card{margin-top:44px;max-width:640px;background:rgba(255,255,255,.97);color:var(--ink);border-radius:22px;padding:26px 30px;display:flex;gap:20px;align-items:flex-start;text-decoration:none;box-shadow:0 22px 50px rgba(0,0,0,.35)}
+.sem-card .ic{font-size:44px;line-height:1;flex:none}.sem-card>span:last-child{min-width:0}
+.sem-card h3{color:var(--deep);font-size:27px}
+.sem-card p{color:var(--mut);margin:0;font-size:21px}
+.badge{display:inline-block;background:#8c3b2e;color:#fff;border-radius:999px;padding:2px 16px;font-size:20px;font-weight:700}
+/* 數字 */
+.stats{background:var(--deep);color:#fff;padding:70px 0}
+.stats .grid{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.stat{text-align:center;padding:10px}
+.stat .num{font-family:"Noto Serif TC",serif;font-size:56px;font-weight:900;color:var(--gold2);line-height:1.15}
+.stat .lab{color:#e9e2cd;font-size:21px}
+/* rise 11 + revealInView */
+.rise{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rise.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rise{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+/* 亮點雷射 4 */
+.laser{position:relative;overflow:hidden;border-radius:26px;aspect-ratio:16/9;background:#dfe8dd}
+.laser img{width:100%;height:100%;object-fit:cover}
+.laser::after{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(255,236,180,.55),transparent 65%);pointer-events:none}
+.two{grid-template-columns:1.05fr .95fr;align-items:center}
+@media(max-width:900px){.two{grid-template-columns:1fr}}
+.mission{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:40px}
+.mission .ic{font-size:42px}
+/* 時間軸 */
+.timeline{margin-top:48px;border-left:4px solid var(--gold);padding-left:36px;display:grid;gap:34px}
+.tl{position:relative}
+.tl::before{content:"";position:absolute;left:-49px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--gold);border:4px solid var(--paper)}
+.tl .when{font-weight:900;color:var(--gold);font-size:24px}
+.tl h3{font-size:28px;color:var(--deep)}
+/* 深色區 */
+.dark{background:linear-gradient(160deg,var(--deep),var(--deep2));color:#fff;overflow:hidden}
+.dark h2{color:#fff}.dark .lead{color:#e9e2cd}
+.dark .card{background:#fff;color:var(--ink)}
+.dark .card h3{color:var(--deep)}.dark .card p,.dark .card li{color:var(--mut)}
+#trail{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.8}
+.dark .wrap{position:relative;z-index:2}
+.tasks{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:44px}
+.tasks .no{font-family:"Noto Serif TC",serif;font-size:52px;color:var(--gold);font-weight:900;line-height:1}
+/* 身分篩選 31 / 篩選 16 */
+.chips{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0}
+.chip{border:2px solid var(--gold);background:#fff;color:var(--deep);border-radius:999px;padding:10px 26px;font-size:21px;font-weight:700;cursor:pointer;font-family:inherit}
+.chip.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.dark .chip{background:transparent;color:#fff}
+.dark .chip.on{background:var(--gold);border-color:var(--gold)}
+.hide-card{display:none!important}
+/* 組織架構 18 */
+.org{display:grid;gap:18px;margin-top:44px}
+.org-row{display:grid;gap:18px}
+.r1{grid-template-columns:1fr}.r3{grid-template-columns:repeat(3,1fr)}.r5{grid-template-columns:repeat(5,1fr)}.r9{grid-template-columns:repeat(3,1fr)}.r6{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.r3,.r5,.r9,.r6{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.r3,.r5,.r9,.r6{grid-template-columns:1fr}}
+.org-lab{font-weight:900;color:var(--gold);letter-spacing:.2em;font-size:20px;margin-top:14px}
+.node{background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:18px;padding:20px 22px;cursor:pointer;text-align:left;font-family:inherit;font-size:22px;width:100%}
+.node h3{font-size:25px;color:var(--deep)}
+.node p{color:var(--mut);font-size:20px;margin:4px 0 0}
+.node.top{background:var(--deep);border-color:var(--deep)}
+.node.top h3{color:#fff}.node.top p{color:var(--gold2)}
+.node.sel{border-color:var(--gold);box-shadow:0 0 0 3px #d9b96a66}
+#orgDetail{margin-top:26px;background:var(--cream);border:2px solid var(--gold);border-radius:22px;padding:30px 34px;color:var(--ink)}
+#orgDetail h3{color:var(--deep);font-size:30px}
+#orgDetail li{color:var(--mut)}
+.org-img{margin-top:36px;border-radius:22px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:#fff}
+.org-img img{width:100%}
+dialog{border:none;border-radius:22px;padding:14px;max-width:96vw;background:#fff}
+dialog img{max-width:92vw;max-height:86vh}
+dialog button{margin-top:12px}
+/* Roadmap 32 */
+.road{margin-top:50px}
+.road-track{position:relative;height:14px;background:var(--line);border-radius:999px;margin:70px 10px 34px}
+.road-fill{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,var(--gold2),var(--gold));border-radius:999px;transition:width .8s}
+#walker{position:absolute;top:-64px;font-size:52px;transform:translateX(-50%);transition:left .8s;line-height:1}
+.road-stops{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:800px){.road-stops{grid-template-columns:1fr 1fr}}
+.stop{background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:18px;padding:22px;cursor:pointer;font-family:inherit;font-size:22px;text-align:left;width:100%}
+.stop h3{color:var(--deep);font-size:25px}.stop p{color:var(--mut);font-size:20px;margin:0}
+.stop.on{border-color:var(--gold);background:var(--cream)}
+/* 跑馬燈 10 */
+.marquee{overflow:hidden;background:var(--gold);color:#fff;padding:16px 0}
+.marquee .track{display:flex;gap:56px;white-space:nowrap;width:max-content;animation:mq 36s linear infinite;font-weight:700;font-size:22px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* 表單 */
+form.join{display:grid;gap:18px;background:#fff;color:var(--ink);border-radius:26px;padding:38px;border:1px solid var(--line)}
+form.join label{font-weight:700;color:var(--deep);display:grid;gap:8px}
+form.join input,form.join select,form.join textarea{font-size:22px;font-family:inherit;padding:14px 18px;border:2px solid var(--line);border-radius:14px;color:var(--ink);background:var(--paper);width:100%}
+#joinOk{display:none;background:#eaf4ec;border:2px solid #3d7a52;color:#1e4d30;border-radius:22px;padding:34px;font-size:24px}
+/* EDM / QR */
+.edm-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:40px}
+.edm-grid img{border-radius:18px;border:1px solid var(--line);width:100%}
+#qrBox{background:#fff;border-radius:22px;padding:26px;text-align:center;color:var(--ink)}
+#qrBox canvas,#qrBox img{margin:0 auto}
+/* 圓點 19 + 浮動鈕 50 */
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:80;display:grid;gap:14px}
+.dots a{width:16px;height:16px;border-radius:50%;background:#b08a3e88;border:2px solid #fff;display:block}
+.dots a.on{background:var(--gold);transform:scale(1.35)}
+@media(max-width:900px){.dots{display:none}}
+#floatJoin{position:fixed;right:22px;bottom:22px;z-index:85;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#fff;text-decoration:none;font-weight:900;font-size:22px;padding:16px 30px;border-radius:999px;box-shadow:0 16px 40px rgba(176,138,62,.5)}
+#floatJoin::after{content:"";position:absolute;inset:-8px;border-radius:999px;border:3px solid var(--gold2);animation:pulse 2.2s ease-out infinite;pointer-events:none}
+@keyframes pulse{0%{opacity:.9;transform:scale(.96)}100%{opacity:0;transform:scale(1.14)}}
+#toTop{position:fixed;left:22px;bottom:22px;z-index:85;width:60px;height:60px;border-radius:50%;border:none;background:var(--deep);color:#fff;font-size:28px;cursor:pointer;display:none}
+/* 研討會頁 */
+#seminarView{display:none}
+body.sem #homeView{display:none}
+body.sem #seminarView{display:block}
+.sem-hero{background:linear-gradient(150deg,var(--deep),#1c5540);color:#fff;padding:170px 0 80px}
+.sem-hero h1{color:#fff;font-size:clamp(36px,5.4vw,66px);font-weight:900}
+.sem-hero .sub{color:var(--gold2);font-size:clamp(24px,3vw,34px);font-family:"Noto Serif TC",serif;margin-top:16px}
+.tags{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}
+.tag{border:2px solid #ffffff77;color:#fff;border-radius:999px;padding:6px 22px;font-size:20px;font-weight:700}
+table.agenda{width:100%;border-collapse:collapse;background:#fff;color:var(--ink);border-radius:20px;overflow:hidden;font-size:21px}
+table.agenda th{background:var(--deep);color:#fff;text-align:left;padding:16px 20px;font-size:21px}
+table.agenda td{padding:16px 20px;border-top:1px solid var(--line);color:var(--ink);vertical-align:top}
+table.agenda td:first-child{white-space:nowrap;font-weight:700;color:var(--gold);width:190px}
+.agenda-wrap{overflow-x:auto;border-radius:20px;box-shadow:0 14px 36px rgba(12,42,32,.1)}
+.speakers{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:44px}
+.spk{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.spk .ph{aspect-ratio:4/3;background:linear-gradient(140deg,#e9dfc6,#cfdccf);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.spk .ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.spk .init{width:130px;height:130px;border-radius:50%;border:5px solid var(--gold);background:var(--deep);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-family:"Noto Serif TC",serif;font-size:56px;font-weight:900}
+.spk .bd{padding:26px 28px}
+.spk h3{color:var(--deep);font-size:29px}
+.spk .role{color:var(--gold);font-weight:700;font-size:21px}
+.spk p{color:var(--mut);font-size:21px}
+.skel{position:absolute;inset:0;background:linear-gradient(100deg,#e6ddc8 40%,#f7f0dc 50%,#e6ddc8 60%);background-size:200% 100%;animation:sk 1.4s infinite}
+@keyframes sk{to{background-position:-200% 0}}
+details.faq{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:24px 30px;margin-bottom:16px}
+details.faq summary{font-weight:900;color:var(--deep);cursor:pointer;font-size:24px}
+details.faq p{color:var(--mut);margin-top:12px}
+.partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:26px}
+.partner{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}
+.partner img{height:76px;width:auto;max-width:100%;object-fit:contain;margin:0 auto 14px}
+.partner .pn{font-weight:700;color:var(--deep);font-size:21px}
+/* 頁尾 */
+footer{background:var(--deep);color:#e9e2cd;padding:80px 0 44px}
+footer h3{color:#fff;font-size:27px;margin-bottom:16px}
+footer a{color:var(--gold2)}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
+#siteMap{display:grid;gap:8px}
+#siteMap a{color:#e9e2cd;text-decoration:none}
+.fixed-foot{border-top:1px solid #ffffff33;margin-top:56px;padding-top:30px;text-align:center;display:grid;gap:8px;font-size:21px}
+.fixed-foot a{color:var(--gold2);text-decoration:none;font-weight:700}
+@media(max-width:560px){body{word-break:normal;overflow-wrap:anywhere}.hero .en{letter-spacing:.08em}.eyebrow{letter-spacing:.18em}section{padding:64px 0}.card{padding:24px}form.join{padding:24px}}
+</style>
+</head>
+<body>
+<div id="finder" role="dialog" aria-label="開場">
+  <div class="frame">
+    <div class="eyebrow">DPPA TAIWAN</div>
+    <h2>數位產品護照管理協會</h2>
+    <p style="color:#e9e2cd">連結台灣與歐盟，接軌 DPP 新時代<br>Connecting Taiwan with the EU in the DPP Era</p>
+  </div>
+  <button id="finderSkip" type="button">進入網站 →</button>
+</div>
+
+<header>
+  <nav class="nav">
+    <a class="brand" href="#top" data-home><img src="https://static.readdy.ai/image/6a9b2cf1a4aa0aa09aa3bfaa/fcb9be1d7afba6f7df1f1d1d4ba0cc3a.png" alt="DPPA 數位產品護照管理協會標誌" onerror="this.remove()"><span>DPPA<small>數位產品護照管理協會</small></span></a>
+    <button class="burger" id="burger" aria-label="選單">☰</button>
+    <div class="menu" id="menu">
+      <a href="#about">認識協會</a><a href="#tasks">四大任務</a><a href="#org">組織架構</a><a href="#committees">產業委員會</a><a href="#seminar" class="sem">🎤 研討會</a><a href="#join">加入協會</a>
+    </div>
+  </nav>
+</header>
+<main id="homeView">
+<section class="hero" id="top" style="padding-top:150px">
+  <img class="bg" src="images/IMG-001.webp" alt="金色光線連結地球與台灣供應鏈" fetchpriority="high">
+  <div class="veil"></div><canvas id="globe" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="eyebrow">DIGITAL PRODUCT PASSPORT ASSOCIATION · TAIWAN</div>
+    <h1>數位產品護照<br>管理協會</h1>
+    <p class="en">Digital Product Passport Management Association</p>
+    <p class="claim"><span id="typed">連結台灣與歐盟，接軌 DPP 新時代</span></p>
+    <p class="sub">歐盟把「產品護照」寫進市場准入規則，台灣供應鏈的每一件產品，都將需要一張能被世界讀懂的身分證。我們把法規、標準、數據與產業聚在一起，讓合規成為台灣的新競爭力。From compliance to competitiveness.</p>
+    <div class="hero-cta"><a class="btn btn-gold" href="#about">認識協會</a><a class="btn btn-ghost" href="#join">加入協會</a></div>
+    <a class="sem-card" href="#seminar">
+      <span class="ic" aria-hidden="true">🎤</span>
+      <span><span class="badge">已圓滿舉行</span>
+      <h3>DPP 國際交流研討會</h3>
+      <p><span class="nw">2026 年 12 月 10 日</span>・台北國際會議中心 <span class="nw">TICC 102</span> 會議室，歐盟標準委員與國際專家齊聚台北。點此回顧議程、講者與完整紀錄 →</p></span>
+    </a>
+  </div>
+</section>
+
+<div class="stats"><div class="wrap grid">
+  <div class="stat"><div class="num" data-count="2027" data-suffix="">2027</div><div class="lab"><span class="nw">2027 年 2 月 18 日</span><br>歐盟電池護照強制上路</div></div>
+  <div class="stat"><div class="num" data-count="9">9</div><div class="lab">個產業委員會<br>Industry Committees</div></div>
+  <div class="stat"><div class="num" data-count="6">6</div><div class="lab">個專案工作小組<br>Working Groups</div></div>
+  <div class="stat"><div class="num" data-count="7">7</div><div class="lab">位專題講者<br>國際交流研討會</div></div>
+  <div class="stat"><div class="num" data-count="30" data-prefix="近 ">近 30</div><div class="lab">位發起人代表<br>產官學研共同發起</div></div>
+</div></div>
+
+<section id="about"><div class="wrap">
+  <div class="grid two">
+    <div class="rise">
+      <div class="eyebrow">ABOUT DPPA · 認識協會</div>
+      <h2>讓每一件台灣產品，<br>都有一張世界讀得懂的護照</h2>
+      <p class="lead" style="margin-top:20px">數位產品護照管理協會（Digital Product Passport Management Association, DPPA，籌備中）於 <span class="nw">2026 年 10 月 1 日</span>在台灣經濟研究院舉辦發起人共識交流會，集結半導體、紡織、自行車、照明、機械設備、節能、資訊系統、國際驗證、顧問服務及研究法人等領域近 <span class="nw">30 位</span>企業與機構代表，共同討論台灣 DPP 產業生態系的建構方向。歐盟《永續產品生態化設計法規》（ESPR）把數位產品護照（DPP）列為產品進入歐洲市場的通行證：材料、碳足跡、維修與回收資訊，都要能被掃描、被驗證、被跨系統交換。</p>
+      <p>台灣是全球供應鏈不可或缺的節點，卻長期在標準制定桌外被動接單。協會的成立，就是要把台灣的產業聲音帶上桌：對內整合九大產業委員會與六個專案小組，對外連結歐盟機構、標準組織與技術夥伴，讓企業在法規生效前就準備好，而不是生效後才追趕。</p>
+      <p><strong>我們的使命——永續合規、供應鏈治理、數據共生。</strong><br>Sustainable compliance · Supply-chain governance · Data symbiosis.</p>
+    </div>
+    <figure class="laser rise" id="laserCard" style="margin:0">
+      <img src="images/IMG-002.webp" alt="掃描 QR code 讀取產品數位護照" loading="lazy">
+    </figure>
+  </div>
+  <div class="grid mission">
+    <article class="card rise"><div class="ic">🌱</div><h3>永續合規</h3><p>把 ESPR、電池法規、PPWR 包裝法規等歐盟新制，翻譯成企業聽得懂、做得到的行動清單。</p></article>
+    <article class="card rise"><div class="ic">🔗</div><h3>供應鏈治理</h3><p>從品牌到二階、三階供應商，建立可追溯、可驗證的產品數據鏈，完整配方留在工廠、合規資訊對外揭露。</p></article>
+    <article class="card rise"><div class="ic">🌐</div><h3>數據共生</h3><p>一次建檔、多方使用：讓產品數據在企業、客戶、監管機關與回收端之間互通，不再重複填表。</p></article>
+  </div>
+</div></section>
+
+<section id="why" style="background:var(--cream)"><div class="wrap">
+  <div class="eyebrow">WHY NOW · 為什麼是現在</div>
+  <h2 class="rise">護照時代，已經開始倒數</h2>
+  <p class="lead rise" style="margin-top:16px">這不是遙遠的倡議，而是寫進歐盟法規的市場准入條件。時程一格一格往前走，準備好的人先拿到訂單。</p>
+  <div class="timeline">
+    <div class="tl rise"><div class="when"><span class="nw">2024 年</span></div><h3>ESPR 生效</h3><p>歐盟《永續產品生態化設計法規》（Regulation (EU) 2024/1781）正式生效，數位產品護照成為產品資訊揭露的核心工具，後續以授權法案逐品類落地。</p></div>
+    <div class="tl rise"><div class="when"><span class="nw">2026 年 7 月 20 日</span></div><h3>DPP 登錄系統上線</h3><p>歐盟 DPP Registry 開始運作，產品識別與登錄資料集中管理；護照內容由經濟營運者或其服務商託管，標準格式由 CEN-CENELEC JTC 24 制定。</p></div>
+    <div class="tl rise"><div class="when"><span class="nw">2026 年 12 月 10 日</span></div><h3>DPP 國際交流研討會</h3><p>協會籌備會在台北國際會議中心舉辦國際交流研討會，歐盟 DPP 標準委員與德國碳管理專家（實體與線上）同台，串聯政策、產業、技術與國際夥伴。</p></div>
+    <div class="tl rise"><div class="when"><span class="nw">2027 年 2 月 18 日</span></div><h3>電池護照強制上路</h3><p>電動車電池、輕型交通工具電池與 <span class="nw">2 kWh</span> 以上工業電池，必須具備電池護照才能在歐盟市場流通——第一張強制護照，倒數已經開始。</p></div>
+    <div class="tl rise"><div class="when"><span class="nw">2027 年起</span></div><h3>紡織、電子、鋼鐵接續納入</h3><p>ESPR 優先品類依序推進：紡織品、電子電機、鋼鐵、家具、輪胎等陸續發布授權法案，台灣主力出口產業幾乎全數在列。</p></div>
+  </div>
+</div></section>
+
+<section class="dark" id="tasks"><canvas id="trail" aria-hidden="true"></canvas><div class="wrap">
+  <div class="eyebrow">OUR MISSIONS · 四大任務</div>
+  <h2 class="rise">協會的四大任務</h2>
+  <p class="lead rise" style="margin-top:16px">Four missions, one goal: making Taiwan DPP-Ready.</p>
+  <div class="grid tasks">
+    <article class="card rise"><div class="no">01</div><h3>政策與國際鏈結</h3><p>建立台灣產業與歐盟政策、市場的對接窗口，與環境部、資源循環署、經濟部及國貿署等單位合作。</p></article>
+    <article class="card rise"><div class="no">02</div><h3>DPP-Ready 評鑑體系</h3><p>建立企業 DPP 導入準備度與能力評估機制，完成 DPP-Ready 評估工具與 SOP，讓種子顧問有一致的方法。</p></article>
+    <article class="card rise"><div class="no">03</div><h3>專業人才培育</h3><p>培育 DPP 與永續合規專業顧問，為產業培養懂法規又懂數據的專業人才。</p></article>
+    <article class="card rise"><div class="no">04</div><h3>產業與市場媒合</h3><p>連結台灣供應鏈、解決方案與歐洲市場需求，協助企業把合規成果轉化為市場機會。</p></article>
+  </div>
+
+  <div style="margin-top:80px">
+    <div class="eyebrow">DPP-READY SERVICES · 服務</div>
+    <h2 class="rise">DPP-Ready 三項服務</h2>
+    <div class="chips" id="whoChips" role="group" aria-label="我是誰">
+      <button class="chip on" data-who="all" type="button">我是誰？全部顯示</button>
+      <button class="chip" data-who="brand" type="button">品牌／出口商</button>
+      <button class="chip" data-who="factory" type="button">製造商／供應商</button>
+      <button class="chip" data-who="pro" type="button">顧問／專業人士</button>
+    </div>
+    <div class="grid tasks" style="margin-top:10px" id="svcGrid">
+      <article class="card rise" data-who="brand factory"><div class="ic" style="font-size:42px">🩺</div><h3>DPP-Ready 診斷</h3><p>企業診斷與輔導：盤點供應商既有數據（多數企業其實已握有一半以上資料），找出缺口與優先順序，產出導入方案。</p></article>
+      <article class="card rise" data-who="factory pro"><div class="ic" style="font-size:42px">🎓</div><h3>課程與人才</h3><p>DPP 與法規課程規劃、專業人才培育與認證，讓團隊自己就能維護產品護照數據，不必事事外包。</p></article>
+      <article class="card rise" data-who="brand pro"><div class="ic" style="font-size:42px">✈️</div><h3>海外市場對接</h3><p>歐盟市場資訊蒐集、國際活動與展會參與、夥伴關係建立，協助企業把 DPP-Ready 變成接單優勢。</p></article>
+    </div>
+    <p style="margin-top:28px"><a class="btn btn-gold" href="https://chatgpt.com/?q=%E6%88%91%E7%9A%84%E4%BC%81%E6%A5%AD%E5%87%BA%E5%8F%A3%E6%AD%90%E7%9B%9F%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E5%8A%A0%E5%85%A5%E6%95%B8%E4%BD%8D%E7%94%A2%E5%93%81%E8%AD%B7%E7%85%A7%E7%AE%A1%E7%90%86%E5%8D%94%E6%9C%83%E5%89%8D%E8%A9%B2%E5%95%8F%E5%93%AA%E4%BA%9B%E5%95%8F%E9%A1%8C%EF%BC%9F" target="_blank" rel="noopener">加入前有顧慮？一鍵問 GPT</a></p>
+  </div>
+</div></section>
+<section id="org"><div class="wrap">
+  <div class="eyebrow">ORGANIZATION · 組織架構</div>
+  <h2 class="rise">協會組織架構圖</h2>
+  <p class="lead rise" style="margin-top:16px">點選任一格，查看該單位的職掌。Governance, execution units, industry committees and working groups — all in one map.</p>
+  <div class="org" id="orgMap">
+    <div class="org-row r1"><button class="node top" type="button" data-t="會員大會" data-d="最高決策機構|審議章程與重大事項|選舉理監事"><h3>👥 會員大會</h3><p>最高決策機構</p></button></div>
+    <div class="org-row r3">
+      <button class="node" type="button" data-t="監事會" data-d="監督會務與財務|稽核與內部控制"><h3>🔍 監事會</h3><p>監督會務與財務</p></button>
+      <button class="node" type="button" data-t="理事會" data-d="決策與業務推動|制定發展策略"><h3>👥 理事會</h3><p>決策與業務推動</p></button>
+      <button class="node" type="button" data-t="顧問團" data-d="政策諮詢與國際合作|產業發展與技術指導"><h3>🤝 顧問團</h3><p>政策諮詢與國際合作</p></button>
+    </div>
+    <div class="org-row r1"><button class="node top" type="button" data-t="秘書長" data-d="統籌會務運作|推動執行與資源整合"><h3>🧭 秘書長</h3><p>統籌會務運作・推動執行與資源整合</p></button></div>
+    <div class="org-lab">執行單位 EXECUTION UNITS</div>
+    <div class="org-row r5">
+      <button class="node" type="button" data-t="會務組" data-d="會員管理|會議與活動規劃|公關與對外聯繫|文件與行政庶務"><h3>🗂️ 會務組</h3><p>會員管理・活動規劃</p></button>
+      <button class="node" type="button" data-t="財務組" data-d="財務規劃與管理|會費收支管理|專案預算控管|財務報表與稽核作業"><h3>🗄️ 財務組</h3><p>財務規劃・預算控管</p></button>
+      <button class="node" type="button" data-t="課程培訓組" data-d="DPP 與法規課程規劃|專業人才培育|講師與教材管理|認證制度推動"><h3>🎓 課程培訓組</h3><p>DPP 課程・人才培育</p></button>
+      <button class="node" type="button" data-t="企業輔導組" data-d="企業診斷與輔導|DPP-Ready 評估|導入方案規劃與執行|案例彙整與成果追蹤"><h3>🏢 企業輔導組</h3><p>企業診斷・DPP-Ready 評估</p></button>
+      <button class="node" type="button" data-t="國際市場行銷組" data-d="國際合作與夥伴關係|歐盟市場資訊蒐集|國際活動與展會參與|市場推廣與品牌行銷"><h3>🌍 國際市場行銷組</h3><p>國際合作・歐盟市場資訊</p></button>
+    </div>
+    <div class="org-lab">產業委員會 INDUSTRY COMMITTEES</div>
+    <div class="org-row r9" id="orgCommittees"></div>
+    <div class="org-lab">專案工作小組 WORKING GROUPS</div>
+    <div class="org-row r6">
+      <button class="node" type="button" data-t="法規研究小組" data-d="ESPR・CBAM・PPWR 法規追蹤與解讀|協助會員掌握歐盟新制時程"><h3>📜 法規研究小組</h3><p>（ESPR・CBAM・PPWR）</p></button>
+      <button class="node" type="button" data-t="數據標準與技術小組" data-d="DPP 數據與系統整合|資料格式與互通性研究"><h3>🗄️ 數據標準與技術小組</h3><p>（DPP 數據與系統整合）</p></button>
+      <button class="node" type="button" data-t="認證評估小組" data-d="DPP-Ready 評鑑制度|企業準備度評估標準"><h3>🛡️ 認證評估小組</h3><p>（DPP-Ready 評鑑）</p></button>
+      <button class="node" type="button" data-t="國際合作小組" data-d="歐盟機構・技術夥伴連結|國際交流活動推動"><h3>🤝 國際合作小組</h3><p>（歐盟機構・技術夥伴）</p></button>
+      <button class="node" type="button" data-t="產業創新小組" data-d="示範專案・新應用開發|跨產業創新案例"><h3>💡 產業創新小組</h3><p>（示範專案・新應用）</p></button>
+      <button class="node" type="button" data-t="標準與政策小組" data-d="國內外標準連結|政策建議與產業發聲"><h3>👥 標準與政策小組</h3><p>（國內外標準連結）</p></button>
+    </div>
+  </div>
+  <div id="orgDetail" aria-live="polite"><h3>會員大會</h3><ul><li>最高決策機構</li><li>審議章程與重大事項</li><li>選舉理監事</li></ul></div>
+  <figure class="org-img rise" id="orgImg" style="margin:36px 0 0"><img src="images/IMG-005.webp" alt="數位產品護照管理協會組織架構圖原圖" loading="lazy"></figure>
+  <p style="color:var(--mut);font-size:20px;margin-top:10px">組織架構圖原圖，點圖可放大查看。</p>
+</div></section>
+<dialog id="orgDialog"><img id="orgDialogImg" alt="組織架構圖放大"><br><button class="btn btn-dark" type="button" onclick="document.getElementById('orgDialog').close()">關閉</button></dialog>
+
+<section id="committees" style="background:var(--cream)"><div class="wrap">
+  <div class="grid two">
+    <div>
+      <div class="eyebrow">INDUSTRY COMMITTEES · 產業委員會</div>
+      <h2 class="rise">九大產業委員會</h2>
+      <p class="lead rise" style="margin-top:16px">每個產業面對的法規時程與數據難題都不同。委員會依產業別彙整案例、共享解法，讓同業一起準備、一起接單。</p>
+      <div class="chips" id="commChips">
+        <button class="chip on" data-f="all" type="button">全部</button>
+        <button class="chip" data-f="eu" type="button">歐盟優先品類</button>
+        <button class="chip" data-f="tw" type="button">台灣主力出口</button>
+        <button class="chip" data-f="cycle" type="button">循環經濟</button>
+      </div>
+    </div>
+    <figure class="laser rise" style="margin:0"><img src="images/IMG-004.webp" alt="供應鏈循環與再生材料示意" loading="lazy"></figure>
+  </div>
+  <div class="grid mission" id="commGrid"></div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+  <div class="eyebrow">ROADMAP · 發展藍圖</div>
+  <h2 class="rise">四階段，走向國際接軌</h2>
+  <div class="road">
+    <div class="road-track"><div class="road-fill" id="roadFill" style="width:12%"></div><div id="walker" style="left:12%" aria-hidden="true">🚶</div></div>
+    <div class="road-stops" id="roadStops">
+      <button class="stop on" type="button"><h3>第一階段｜籌備與基礎建設</h3><p>發起人共識、章程與組織架構建立、國際交流研討會舉辦。</p></button>
+      <button class="stop" type="button"><h3>第二階段｜服務啟動與示範</h3><p>DPP-Ready 診斷與課程啟動，紡織、電池／自行車、照明三項 Pilot 示範先行。</p></button>
+      <button class="stop" type="button"><h3>第三階段｜產業擴散與制度建立</h3><p>九大產業委員會全面運作，評鑑與認證制度落地，案例擴散到供應鏈上下游。</p></button>
+      <button class="stop" type="button"><h3>第四階段｜<span class="nw">2028</span> 國際接軌與規模化</h3><p>與歐盟機構與國際標準組織建立常態連結，台灣經驗輸出國際。</p></button>
+    </div>
+  </div>
+</div></section>
+
+<div class="marquee" data-no-nw aria-hidden="true"><div class="track" id="mqTrack"></div></div>
+
+<section id="activities"><div class="wrap">
+  <div class="grid two">
+    <figure class="laser rise" style="margin:0"><img src="images/IMG-003.webp" alt="台北國際會議中心研討會舞台" loading="lazy"></figure>
+    <div class="rise">
+      <div class="eyebrow">ACTIVITIES · 活動足跡</div>
+      <h2>從共識交流會，<br>到國際研討會</h2>
+      <p style="margin-top:18px"><span class="nw">2026 年 10 月 1 日</span>，協會在台灣經濟研究院舉辦發起人共識交流會，從「被要資料」談到「掌握價值」：近 <span class="nw">30 位</span>企業與法人代表，圍繞同一個問題——歐盟 DPP 時代，台灣供應鏈要怎麼做到 DPP Ready？紡織、電池／自行車與照明三項 Pilot 也已啟動。</p>
+      <p><span class="nw">2026 年 12 月 10 日</span>召開會員大會及理監事會議，同日在台北國際會議中心舉辦 DPP 國際交流研討會，歐盟 DPP 標準委員與德國專家親自解析供應鏈合規新局；<span class="nw">2027 年 3 月</span>將舉行協會正式成立記者會。</p>
+      <p><a class="btn btn-dark" href="#seminar">回顧研討會完整紀錄 →</a></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="join" style="background:var(--cream)"><div class="wrap">
+  <div class="eyebrow">JOIN US · 加入協會</div>
+  <h2 class="rise">想參加下一場？留下資料</h2>
+  <p class="lead rise" style="margin:16px 0 36px">無論您想加入協會、參加下一場研討會、預約 DPP-Ready 診斷，或只是想先聊聊，留下資料，我們會與您聯繫。</p>
+  <form class="join" data-works-form="dppa-assoc" id="joinForm" novalidate>
+    <label>姓名 *<input name="name" required autocomplete="name" placeholder="請輸入姓名"></label>
+    <label>手機 *<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="09xx-xxx-xxx"></label>
+    <label>Email *<input name="email" required type="email" autocomplete="email" placeholder="you@example.com"></label>
+    <label>想參加類型
+      <select name="type"><option>加入協會</option><option>參加下一場研討會</option><option>DPP-Ready 診斷諮詢</option><option>課程與人才培訓</option><option>其他合作</option></select>
+    </label>
+    <label>備註<textarea name="note" rows="4" placeholder="您的產業、產品，或想先了解的問題"></textarea></label>
+    <p id="joinErr" style="color:#8c3b2e;font-weight:700;margin:0"></p>
+    <button class="btn btn-gold" type="submit" style="justify-self:start">送出資料</button>
+  </form>
+  <div id="joinOk" role="status"><strong>🎉 已收到您的資料，謝謝您！</strong><br>協會團隊將盡快與您聯繫。也可以直接聯絡 <span class="nw">許慈雅 0937-568-722</span> 或 <a href="mailto:info@dppatw.org">info@dppatw.org</a>。</div>
+</div></section>
+
+<section id="edm"><div class="wrap">
+  <div class="eyebrow">SHARE · 分享協會</div>
+  <h2 class="rise">EDM 下載與 QR 分享</h2>
+  <p class="lead rise" style="margin-top:16px">歡迎下載協會 EDM，分享給供應鏈夥伴；或掃描 QR code，直接開啟本頁。</p>
+  <div class="grid edm-grid">
+    <article class="card rise"><h3>直式 EDM</h3><img src="edm/edm-vertical.webp" alt="協會直式 EDM" loading="lazy"><p style="margin-top:16px"><a class="btn btn-dark" href="edm/edm-vertical.webp" download>下載直式 EDM</a></p></article>
+    <article class="card rise"><h3>橫式 EDM</h3><img src="edm/edm-horizontal.webp" alt="協會橫式 EDM" loading="lazy"><p style="margin-top:16px"><a class="btn btn-dark" href="edm/edm-horizontal.webp" download>下載橫式 EDM</a></p></article>
+    <article class="card rise"><h3>本頁 QR code</h3><div id="qrBox"></div><p style="text-align:center">掃描開啟協會官網<br>Scan to visit DPPA Taiwan</p></article>
+  </div>
+</div></section>
+</main>
+<main id="seminarView">
+<section class="sem-hero"><div class="wrap">
+  <div class="eyebrow">DPP INTERNATIONAL EXCHANGE FORUM · 研討會專頁</div>
+  <h1>DPP 數位產品護照時代<br>供應鏈競爭力新座標</h1>
+  <p class="sub">國際交流研討會｜從國際標準到產業落地實踐</p>
+  <p style="color:#e9e2cd;max-width:52em">The Digital Product Passport Era — A New Benchmark for Supply Chains. 歐盟 DPP 標準委員來台，解析供應鏈合規新局。</p>
+  <div class="tags"><span class="tag">政策趨勢</span><span class="tag">產業實證</span><span class="tag">顧問智庫</span><span class="tag">國際夥伴</span></div>
+  <p style="color:#e9e2cd;max-width:52em">數位產品護照管理協會，與歐盟 DPP 標準委員會，共同解讀台灣供應鏈下一步。</p>
+  <p style="font-size:26px"><span class="badge">已圓滿舉行</span>　<span class="nw">2026 年 12 月 10 日（四）13:30–17:00</span><br>台北國際會議中心 <span class="nw">TICC 102</span> 會議室（台北市信義區信義路五段 1 號）</p>
+  <p style="margin-top:26px"><a class="btn btn-gold" href="#join" data-goto-join>想參加下一場？留下資料</a>　<a class="btn btn-ghost" href="#top" data-home>← 返回協會首頁</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">ABOUT THE FORUM · 關於研討會</div>
+  <h2>研討會主軸：從國際標準到產業落地實踐</h2>
+  <div style="margin-top:24px;max-width:60em">
+    <p>數位產品護照（Digital Product Passport, DPP）正逐步改變全球供應鏈的競爭規則。隨著歐盟《永續產品生態設計規則》（ESPR）推進，產品碳足跡、材料溯源與循環性等資訊，將依不同產品類別與法規時程，逐步成為企業進入歐洲市場的重要合規要求。</p>
+    <p>未來，產品的競爭力不再僅取決於成本、品質與交期，更在於企業能否以可信、透明且可追溯的數據，展現產品的永續價值。本次研討會以「從國際標準到產業落地實踐」為主軸，串聯歐盟政策趨勢、台灣產業競爭力與企業導入實務，深入探討 DPP 為台灣供應鏈帶來的挑戰與機遇。</p>
+    <p>研討會邀請歐盟 DPP 標準制定相關專家，分享國際標準發展與產業趨勢；由台灣經濟研究院解析永續合規如何提升台灣供應鏈競爭力；並透過數據治理、技術工具與導入方法的實務分享，進一步探討企業因應策略。最後以<strong>紡織及資源循環</strong>等產業案例，呈現 DPP 在不同產業的應用情境與實踐經驗。</p>
+    <p>從國際標準接軌、產業轉型到企業實際導入，這不僅是一場掌握歐盟法規趨勢的研討會，更是台灣產業布局下一階段國際競爭力的重要交流平台。與台歐產業及專業夥伴共同探索 DPP 帶來的新機遇，攜手推動台灣供應鏈邁向永續合規與國際市場的新未來。</p>
+  </div>
+  <div class="eyebrow" style="margin-top:44px">WHY ATTEND · 為什麼參加</div>
+  <div class="grid mission">
+    <article class="card"><div class="ic">🇪🇺</div><h3>01｜歐盟第一線標準視角</h3><p>歐盟 DPP 標準委員親臨，解讀標準走向與台灣供應鏈的機會窗口。</p></article>
+    <article class="card"><div class="ic">🏭</div><h3>02｜可被驗證的產業實證</h3><p>紡織與資源循環示範企業現身說法。</p></article>
+    <article class="card"><div class="ic">🗺️</div><h3>03｜從合規到落地的完整路徑</h3><p>顧問智庫展示如何陪企業從合規走到市場落地。</p></article>
+    <article class="card"><div class="ic">🤝</div><h3>04｜跨域夥伴的同場連結</h3><p>政策、產業、技術與國際夥伴的交流與商機媒合。</p></article>
+  </div>
+</div></section>
+
+<section style="background:var(--cream)"><div class="wrap">
+  <div class="eyebrow">AGENDA · 議程</div>
+  <h2>完整議程</h2>
+  <p class="lead" style="margin:14px 0 30px"><span class="nw">2026 年 12 月 10 日（四）13:30–17:00</span>，台北國際會議中心 <span class="nw">TICC 102</span> 會議室。</p>
+  <div class="agenda-wrap"><table class="agenda">
+    <tr><th>時間</th><th>內容</th><th>講者</th></tr>
+    <tr><td><span class="nw">13:30–13:40</span></td><td>開場引言</td><td>楊豐憶｜數位產品護照管理協會</td></tr>
+    <tr><td><span class="nw">13:40–13:50</span></td><td>貴賓致詞</td><td>林欣吾｜台灣經濟研究院副院長</td></tr>
+    <tr><td><span class="nw">—</span></td><td>貴賓與全體合影</td><td>—</td></tr>
+    <tr><td><span class="nw">14:00–14:20</span></td><td>Shaping the DPP in Europe: Standards, AI and Value Beyond Compliance<br>在歐洲形塑數位產品護照：標準制定、AI 應用與合規之外的價值（線上連線）</td><td>Thomas L. Rödding｜歐洲數位產品護照聯合技術委員會 JTC 24 共同主席</td></tr>
+    <tr><td><span class="nw">14:20–14:35</span></td><td>臺灣資源循環政策與歐盟接軌／綠色設計與再生材料應用</td><td>劉坤興 博士｜工業技術研究院綠能所</td></tr>
+    <tr><td><span class="nw">14:35–14:50</span></td><td>What EU Customers Will Ask For Next<br>歐盟客戶的新需求：規模化的碳數據管理</td><td>Torsten Groos｜VERSO GmbH 氣候解決方案副總裁</td></tr>
+    <tr><td><span class="nw">14:50–15:05</span></td><td>歐盟買家要的，是你的產品履歷／台灣供應鏈廠家的 DPP-Ready 準備指南與業界 DPP 問題回答</td><td>吳翎弘｜德國 Horiox GmbH 創辦人</td></tr>
+    <tr><td><span class="nw">15:05–15:25</span></td><td>中場休息與交流／下午茶時間</td><td>—</td></tr>
+    <tr><td><span class="nw">15:25–15:40</span></td><td>從布料到成衣／崑洲實業的跨國供應鏈與數位產品護照應用</td><td>劉大維｜崑洲實業股份有限公司永續發展委員會</td></tr>
+    <tr><td><span class="nw">15:40–15:55</span></td><td>從校園到歐洲／DPP 驅動的舊衣再製新衣循環商業模式</td><td>英宗宏 博士｜德明科大 USR 計畫主持人／台灣區製衣公會產業創新委員會主委</td></tr>
+    <tr><td><span class="nw">15:55–16:10</span></td><td>藏在工廠裡的黃金／重新發現廢棄物的價值與數位產品護照應用</td><td>陳信亦｜澄和科技股份有限公司總經理</td></tr>
+    <tr><td><span class="nw">16:10–16:20</span></td><td>協會說明</td><td><a href="https://valuefieldcreative.com/about/" target="_blank" rel="noopener">許慈雅</a>｜數位產品護照管理協會</td></tr>
+    <tr><td><span class="nw">16:20–16:50</span></td><td>交流時間</td><td>—</td></tr>
+  </table></div>
+  <p style="margin-top:18px">＊本場已於 2026 年 12 月 10 日圓滿舉行，以上為當日議程紀錄。</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">SPEAKERS · 講者簡介</div>
+  <h2>七位講者</h2>
+  <p class="lead" style="margin:14px 0 30px">七位來自歐盟標準制定、政策智庫、國際永續軟體與臺灣產業現場的講者，從標準走向政策，再走到企業實際導入的現場經驗。</p>
+  <div class="grid speakers" id="speakerGrid"></div>
+</div></section>
+
+<section style="background:var(--cream)"><div class="wrap">
+  <div class="eyebrow">FAQ · 常見問題</div>
+  <h2 style="margin-bottom:34px">常見問題</h2>
+  <p class="lead" style="margin-bottom:26px">關於這場研討會，報名前最常被問到的幾件事。</p>
+  <details class="faq"><summary>01｜這場研討會在什麼時候、在哪裡舉行？</summary><p>2026 年 12 月 10 日（星期四）13:30–17:00，於台北國際會議中心（TICC）102 會議室舉行，地址為台北市信義區信義路五段 1 號 102 會議室。本場已圓滿舉行。</p></details>
+  <details class="faq"><summary>02｜這場研討會的主題是什麼？</summary><p>主軸為「從國際標準到產業落地實踐」。內容串聯歐盟《永續產品生態設計規則》（ESPR）與數位產品護照（DPP）的政策趨勢、台灣供應鏈的合規競爭力，以及企業實際導入的數據治理、技術工具與方法。</p></details>
+  <details class="faq"><summary>03｜還可以報名嗎？下一場怎麼參加？</summary><p>本場研討會已於 2026 年 12 月 10 日舉行完畢，報名已截止。想參加下一場，請<a href="#join" data-goto-join>留下資料</a>，下一場活動開放時會優先通知您。</p></details>
+  <details class="faq"><summary>04｜適合哪些人參加？</summary><p>適合關注歐盟 ESPR 與 DPP 合規的台灣出口製造業者，以及供應鏈管理、永續與 ESG、產品數據治理、國際業務等職能的主管與實務人員。</p></details>
+  <details class="faq"><summary>05｜會分享哪些產業的實際案例？</summary><p>議程規劃了紡織與資源循環兩個產業的應用案例，呈現 DPP 在不同產業的導入情境與實踐經驗，並由歐盟永續數據管理專家分享供應鏈治理實務。</p></details>
+  <details class="faq"><summary>06｜議程中會有哪些講者？</summary><p>專題分享共七位：歐洲數位產品護照聯合技術委員會 JTC 24 共同主席 Thomas L. Rödding（線上與會）、工業技術研究院綠能所經理劉坤興博士、VERSO GmbH 氣候解決方案副總裁 Torsten Groos、德國 Horiox GmbH 創辦人暨德國臺灣商會聯合會總會長吳翎弘、崑洲實業永續發展委員會主任委員劉大維、德明財經科技大學 USR 計畫主持人暨台灣區製衣工業同業公會產業創新委員會主任委員英宗宏博士，以及澄和科技創辦人、董事長暨總經理陳信亦。議題之外，議程另安排數位產品護照管理協會楊豐憶開場引言、許慈雅協會說明，並邀請台灣經濟研究院副院長林欣吾貴賓致詞。</p></details>
+  <details class="faq"><summary>07｜有問題要找誰聯絡？</summary><p>請洽協會代表許慈雅 Yvonne Hsu，電話 <a href="tel:+886937568722">0937-568-722</a>，或來信 <a href="mailto:info@dppatw.org">info@dppatw.org</a>。</p></details>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">VENUE &amp; TRANSPORT · 交通資訊</div>
+  <h2>台北國際會議中心 TICC</h2>
+  <p class="lead" style="margin:14px 0 30px">研討會於台北國際會議中心（TICC）102 會議室舉行，就在台北 101 旁、世貿中心對面，捷運、開車與計程車都很方便。地址：台北市信義區信義路五段 1 號 <span class="nw">102 會議室</span>。計程車請於「台北國際會議中心」或「信義路五段 1 號」下車，大廳入口位於信義路側。</p>
+  <div class="grid mission" style="margin-top:0">
+    <article class="card"><div class="ic">🚇</div><h3>捷運</h3><p>搭淡水信義線（紅線）至「台北 101／世貿」站 1 號出口，步行約 3 分鐘即抵達。</p></article>
+    <article class="card"><div class="ic">✈️</div><h3>從桃園機場出發</h3><p>搭機場捷運至台北車站，轉板南線至市政府站；或直接搭乘計程車，車程約 45–60 分鐘。</p></article>
+    <article class="card"><div class="ic">🚗</div><h3>自行開車／停車</h3><p>TICC 地下停車場（B1）提供收費停車，入口位於信義路五段；平日車位有限，建議提早抵達。</p></article>
+    <article class="card"><div class="ic">📍</div><h3>地址與地圖</h3><p id="addrText">台北市信義區信義路五段1號 台北國際會議中心102會議室</p><p><button class="btn btn-dark" type="button" id="copyAddr">複製地址</button> <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E4%B8%AD%E5%BF%83" target="_blank" rel="noopener">Google 地圖</a></p></article>
+  </div>
+</div></section>
+
+<section style="background:var(--cream)"><div class="wrap">
+  <div class="eyebrow">PARTNERS · 合作夥伴</div>
+  <h2>指導、主辦與夥伴單位</h2>
+  <div id="partnerBox"></div>
+  <div class="card" style="margin-top:44px">
+    <h3>聯絡我們</h3>
+    <p>洽詢｜協會代表 許慈雅 Yvonne Hsu，電話 <a href="tel:+886937568722">0937-568-722</a>，Email：<a href="mailto:info@dppatw.org">info@dppatw.org</a>。還有其他問題？歡迎直接與我們聯繫。</p>
+    <p><a class="btn btn-gold" href="#join" data-goto-join>想參加下一場？留下資料</a>　<a class="btn btn-dark" href="#top" data-home>← 返回協會首頁</a></p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div><h3>數位產品護照管理協會</h3><p>Digital Product Passport Management Association, Taiwan<br>連結台灣與歐盟，接軌 DPP 新時代。</p><p>聯絡：<span class="nw">許慈雅 0937-568-722</span><br><a href="mailto:info@dppatw.org">info@dppatw.org</a></p></div>
+    <div><h3>網站地圖</h3><nav id="siteMap" aria-label="網站地圖"></nav></div>
+    <div><h3>快速連結</h3><nav style="display:grid;gap:8px"><a href="#seminar">🎤 DPP 國際交流研討會</a><a href="#join">加入協會</a><a href="#edm">EDM 下載與分享</a><a href="https://seminar202612.dppatw.org/" target="_blank" rel="noopener">原研討會網站</a></nav></div>
+  </div>
+  <div class="fixed-foot">
+    <div>本網頁由 Muse AI 製作</div>
+    <div>出品人：<a href="https://www.bymyway.com/" target="_blank" rel="noopener">大樹教練</a></div>
+    <div>友善連結：<a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">榮樹下</a></div>
+    <div><a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a></div>
+  </div>
+</div></footer>
+
+<nav class="dots" id="dots" aria-label="段落導覽"></nav>
+<a id="floatJoin" href="#join">加入協會</a>
+<button id="toTop" type="button" aria-label="回到頂部">↑</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+(function(){
+"use strict";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+/* 資料（內容分離 6） */
+var COMMITTEES=[
+ {n:"紡織產業委員會",i:"👕",f:"eu tw",d:"ESPR 優先品類，布料到成衣的供應鏈數據與纖維成分揭露。"},
+ {n:"電池與自行車產業委員會",i:"🔋",f:"eu tw",d:"2027 年電池護照第一線，電動車、輕型交通工具與工業電池。"},
+ {n:"電子電機產業委員會",i:"💻",f:"eu tw",d:"ICT 產品護照與維修、回收資訊揭露，台灣出口主力。"},
+ {n:"汽車與運輸產業委員會",i:"🚗",f:"tw",d:"車用零組件材料追溯與碳足跡，連結歐洲車廠要求。"},
+ {n:"金屬與機械產業委員會",i:"🏭",f:"eu tw",d:"鋼鐵等金屬產品的 ESPR 規範與 CBAM 數據銜接。"},
+ {n:"化妝品與消費性產品產業委員會",i:"🧴",f:"tw",d:"成分透明與包裝法規 PPWR 的因應與標示。"},
+ {n:"食品與農業產業委員會",i:"🍽️",f:"tw cycle",d:"食品溯源與農業永續數據，連結國際市場要求。"},
+ {n:"循環經濟與再生材料產業委員會",i:"♻️",f:"cycle eu",d:"再生材料含量、回收再製與產品全生命週期管理。"},
+ {n:"其他產業委員會",i:"•••",f:"cycle",d:"依需求設置，歡迎新興產業提出籌組需求。"}];
+var SPEAKERS=[
+ {n:"01｜Thomas L. Rödding（線上連線）",init:"TR",r:"歐洲數位產品護照聯合技術委員會 JTC 24 共同主席",img:"https://static.readdy.ai/image/6a9b2cf1a4aa0aa09aa3bfaa/9aa5beae41b25c1ab3a9befa5ad0db2d.png",b:"現任歐洲數位產品護照聯合技術委員會 JTC 24 共同主席，參與制定跨產業通用的數位產品護照系統標準，工作涵蓋產品識別、資料交換與長期保存，讓企業能透過唯一識別碼取得可信、結構化的產品資料，並在產品全生命週期中持續使用；對臺灣供應商而言，同一份產品資料可供不同品牌與平台使用。他同時代表 ISO/IEC 數位產品護照聯合技術委員會 JTC 5，負責與人工智慧分技術委員會 JTC 1/SC 42 聯絡，並在德國標準化協會（DIN）相關委員會擔任領導職務。"},
+ {n:"02｜劉坤興 博士",init:"劉",r:"工業技術研究院綠能所經理",img:"https://static.readdy.ai/image/6a9b2cf1a4aa0aa09aa3bfaa/0c1fb0fc26cf2b31e1bbac0de5e1c1e7.jpg",b:"現任工業技術研究院綠能所經理，從事循環經濟與永續領域的研究服務、政府智庫諮詢及產業輔導，專長涵蓋數位產品護照（DPP）、物流分析、環境經濟、企業減碳及環境資訊數位化。目前參與我國 DPP 試行與制度規劃，關注歐盟 CIRPASS-2、聯合國 UN/CEFACT 透明度協定（UNTP）及歐盟相關法規，聚焦筆電、電池及紡織品等產品的 DPP 實務應用，包括中小企業導入、產業驗證及制度設計；近年主持多項循環經濟、產品碳足跡與綠色轉型計畫。"},
+ {n:"03｜Torsten Groos",init:"TG",r:"VERSO GmbH 氣候解決方案副總裁",img:"https://static.readdy.ai/image/6a9b2cf1a4aa0aa09aa3bfaa/ea8db8c5df3bb2d9cd48f8ff0fa7f02a.jpg",b:"現任德國永續軟體公司 VERSO 氣候解決方案副總裁，負責碳管理軟體開發，涵蓋企業碳足跡（CCF）、產品碳足跡（PCF）及生命週期評估（LCA），並推動國際市場拓展與夥伴合作。在企業顧問、創業與永續軟體領域累積逾 20 年經驗，曾協助德國及跨國企業推動策略與營運轉型；加入 VERSO 前曾創辦碳盤查軟體新創公司並擔任董事總經理，也曾任 ESG 顧問合作社 UNO INO eG 合夥人。"},
+ {n:"04｜吳翎弘 Calvin Wu",init:"吳",r:"德國 Horiox GmbH 創辦人／GTCC 總會長／ETCC 副總會長",img:"https://static.readdy.ai/image/6a9b2cf1a4aa0aa09aa3bfaa/d3dbe1b1e4f6d6e1b0f9f6ea5c2d0a28.png",b:"專注於歐盟數位產品護照（DPP），串聯歐洲 DPP 的標準、專家與產業資源，協助台灣與亞洲製造業對接歐洲市場。他是 Horiox GmbH 創辦人，公司位於德國法蘭克福，提供 DPP-as-a-Service：從產品碳足跡（PCF）、CBAM，到紡織、電池、LED 照明與汽車等歐盟優先管制產業的 DPP 資料準備與合規對接，讓廠商把分散的供應鏈資料整理成歐洲買家與品牌讀得懂、信得過的數位產品護照，並延伸到品牌採購、產品行銷與售後服務。同時擔任第 33 屆德國台灣商會聯合會（GTCC）總會長、歐洲台灣商會聯合總會（ETCC）副總會長及 ETCC ESG 工作小組副主任委員；2026 年起多次在法蘭克福與台北的論壇及研討會分享 DPP 最新發展。"},
+ {n:"05｜劉大維 David Liu",init:"劉",r:"崑洲實業股份有限公司永續發展委員會主任委員",img:"https://static.readdy.ai/image/6a9b2cf1a4aa0aa09aa3bfaa/0d39b95aeb3e0b8b1e4a4d9c47b5f9e15.png",b:"現任崑洲實業股份有限公司永續發展委員會主任委員。崑洲實業隸屬崑洲集團，是總部設於臺灣的成衣製造商，1982 年從海灘褲起家，逐步拓展至戶外機能、運動訓練及日常休閒服飾；與國際品牌共同開發，從設計打樣延伸至量產，並在柬埔寨、越南及中國大陸設有製造據點。本次交流從集團自有品牌 VAST 機能服飾切入，探討臺灣總部如何從 ISO 14067 碳足跡認證出發，模擬整合品牌、物料供應、生產製造與貨運物流對 DPP 資料串連及數位能力的需求，讓利害關係人共用數位產品護照資料。"},
+ {n:"06｜英宗宏 博士",init:"英",r:"德明財經科技大學 USR 計畫主持人／台灣區製衣工業同業公會產業創新委員會主任委員",img:"https://storage.helloreaddy.io/project_files/f5affc7a-cd9a-463b-9e9f-edce3c89e927/70940a38-9e82-4ca5-8346-6de32294d8f8_compressed_S__144769132.webp",b:"現任德明財經科技大學 USR 計畫主持人及台灣區製衣工業同業公會產業創新委員會主任委員。擁有美國威斯康辛大學麥迪遜分校紡織科學博士學位，曾任台雅國際總經理、新光紡織副總經理及紡拓會副秘書長，熟悉成衣經營、國際行銷與紡織產業發展。透過德明科大甘丹永續時尚公益平臺推動產學合作，串聯校園、設計師與紡織業者，探索舊衣與餘布再製的可能；本次以校園實踐為例，分享如何運用數位產品護照串聯舊衣回收與成衣再製，發展面向歐洲市場的循環商業模式。"},
+ {n:"07｜陳信亦 Samson Chen",init:"陳",r:"澄和科技股份有限公司創辦人、董事長暨總經理",img:"https://storage.helloreaddy.io/project_files/f5affc7a-cd9a-463b-9e9f-edce3c89e927/2b56a9e5-9c6e-4c9e-9d5f-3872e0af3bff_compressed__.webp",b:"現任澄和科技股份有限公司創辦人、董事長暨總經理，並擔任 TASS 台灣永續供應協會理事。擁有 16 年環境工程產業經驗，專長涵蓋高難度廢水處理、廢酸回收、水中採礦、廢棄物資源化及含油污染土壤整治等領域；公司團隊具備高污染廢棄物處理與水處理系統工程實務經驗，致力於透過技術創新，將工業廢液與廢棄物轉化為高價值再生材料，重新導入工業市場循環使用，實踐資源循環、淨零減碳與環境永續。"}];
+var PARTNERS=[
+ {g:"指導單位",items:[{n:"環境部資源循環署",img:"https://public.readdy.ai/ai/img_res/96279411-2574-42be-88e0-4ba421bb9282.png"}]},
+ {g:"主辦單位",items:[{n:"數位產品護照管理協會籌備會",img:"https://static.readdy.ai/image/6a9b2cf1a4aa0aa09aa3bfaa/fcb9be1d7afba6f7df1f1d1d4ba0cc3a.png"}]},
+ {g:"協辦單位",items:[
+   {n:"台灣區製衣工業同業公會 產業創新委員會",img:"https://static.readdy.ai/image/58e94bfebbcc99bdca7fbfb17dbc9091/fefe2f3f921df6efbc65f9e6c4683488.png"},
+   {n:"德明科技大學",img:"https://static.readdy.ai/image/58e94bfebbcc99bdca7fbfb17dbc9091/cc97089ecef41c22f632186683905c3c.png"},
+   {n:"亞瑞仕知識學苑",img:"https://storage.helloreaddy.io/project_files/f5affc7a-cd9a-463b-9e9f-edce3c89e927/e1299642-b3c2-4178-be63-e88300b14597_compressed_ARESLOGO___0.webp"},
+   {n:"社團法人台灣願景發展協會",img:"https://public.readdy.ai/ai/img_res/1918f171-3711-45f2-b74b-0fb4cffd86e6.png"}]},
+ {g:"國際媒體夥伴",items:[{n:"The Icons",url:"https://theicons.com.tw/",img:"https://storage.helloreaddy.io/project_files/f5affc7a-cd9a-463b-9e9f-edce3c89e927/82c77046-934e-4ad6-8821-e725cb1e3806_compressed_The-Icons-logo.webp"}]},
+ {g:"倡議夥伴",items:[{n:"DayOne Solutions 億齊商業智慧",url:"https://dayone.tw/"},
+   {n:"磁雅商務（企業價值放大器）",url:"https://valuefieldcreative.com/",img:"https://storage.helloreaddy.io/project_files/f5affc7a-cd9a-463b-9e9f-edce3c89e927/574bb390-97ae-4164-b849-024138b87bd0_compressed_01_primary_E_transparent.webp"},
+   {n:"G-MAX 捷寶國際有限公司",url:"https://www.g-max.com.tw/",img:"https://storage.helloreaddy.io/project_files/f5affc7a-cd9a-463b-9e9f-edce3c89e927/5ac59c39-12fa-464c-9831-1849b9700eb3_compressed_Bradlogo.webp"},
+   {n:"德國 Horiox GmbH",url:"https://horiox.com/",img:"https://static.readdy.ai/image/58e94bfebbcc99bdca7fbfb17dbc9091/f48ea189d913d3bb97d246f63acbec90.png"},
+   {n:"Abestarlive",url:"https://abestarlive.com/",img:"https://public.readdy.ai/ai/img_res/9385fb64-2179-41c8-a8fd-be1e731be7de.png"},
+   {n:"SmartFlowX 智通達機童科技",url:"https://smartflowx.com/",img:"https://storage.helloreaddy.io/project_files/f5affc7a-cd9a-463b-9e9f-edce3c89e927/b9ec11c1-9045-4cf0-86e0-c0be598b914f_compressed_SmartFlowX___.webp"}]}];
+
+/* 產業委員會卡＋組織圖格 */
+$("#commGrid").innerHTML=COMMITTEES.map(function(c){return '<article class="card rise" data-f="'+c.f+'"><div class="ic" style="font-size:42px">'+c.i+'</div><h3>'+c.n+'</h3><p>'+c.d+'</p></article>'}).join("");
+$("#orgCommittees").innerHTML=COMMITTEES.map(function(c){return '<button class="node" type="button" data-t="'+c.n+'" data-d="'+c.d+'"><h3>'+c.i+" "+c.n+'</h3></button>'}).join("");
+/* 講者卡（51 閃光骨架） */
+$("#speakerGrid").innerHTML=SPEAKERS.map(function(s){
+ var ph=s.img?'<div class="skel"></div><img src="'+s.img+'" alt="'+s.n+'" loading="lazy" onload="this.previousElementSibling.remove()" onerror="this.remove()">':'<div class="init">'+s.init+"</div>";
+ return '<article class="spk"><div class="ph">'+ph+'</div><div class="bd"><h3>'+s.n+'</h3><p class="role">'+s.r+"</p><p>"+s.b+"</p></div></article>"}).join("");
+/* 夥伴 */
+$("#partnerBox").innerHTML=PARTNERS.map(function(g){
+ return '<h3 class="serif" style="font-size:28px;color:var(--deep);margin-top:38px">'+g.g+'</h3><div class="partners">'+g.items.map(function(p){
+  var inner=(p.img?'<img src="'+p.img+'" alt="'+p.n+'" loading="lazy" onerror="this.remove()">':'')+'<div class="pn">'+p.n+"</div>";
+  return p.url?'<a class="partner" href="'+p.url+'" target="_blank" rel="noopener">'+inner+"</a>":'<div class="partner">'+inner+"</div>"}).join("")+"</div>"}).join("");
+/* 跑馬燈 10 */
+var mq=["2026/12/10 DPP 國際交流研討會圓滿舉行","2027/2/18 電池護照強制上路","九大產業委員會","六個專案工作小組","DPP-Ready 診斷啟動","連結台灣與歐盟 Connecting Taiwan with the EU"];
+var mqHtml=mq.map(function(t){return "<span>✦ "+t+"</span>"}).join("");
+$("#mqTrack").innerHTML=mqHtml+mqHtml;
+/* 頁尾網站地圖自動長出 46 */
+var secs=[["top","首頁"],["about","認識協會"],["why","為什麼是現在"],["tasks","四大任務與服務"],["org","組織架構"],["committees","產業委員會"],["roadmap","發展藍圖"],["activities","活動足跡"],["join","加入協會"],["edm","EDM 下載"],["seminar","研討會專頁"]];
+$("#siteMap").innerHTML=secs.map(function(s){return '<a href="#'+s[0]+'">'+s[1]+"</a>"}).join("");
+$("#dots").innerHTML=secs.slice(0,9).map(function(s){return '<a href="#'+s[0]+'" aria-label="'+s[1]+'" title="'+s[1]+'"></a>'}).join("");
+
+/* 取景器 13：一次、≤3 秒可跳過 */
+var finder=$("#finder");
+function closeFinder(){finder.classList.add("hide");setTimeout(function(){finder.remove()},700)}
+if(sessionStorage.getItem("dppaFinder")||reduced||location.hash){finder.remove()}
+else{sessionStorage.setItem("dppaFinder","1");setTimeout(closeFinder,2600);$("#finderSkip").addEventListener("click",closeFinder)}
+
+/* 漢堡 */
+$("#burger").addEventListener("click",function(){$("#menu").classList.toggle("open")});
+$$("#menu a").forEach(function(a){a.addEventListener("click",function(){$("#menu").classList.remove("open")})});
+
+/* 視圖切換：#seminar 獨立頁 */
+function route(){
+ var h=location.hash.replace("#","");
+ if(h==="seminar"){document.body.classList.add("sem");window.scrollTo(0,0)}
+ else{document.body.classList.remove("sem");
+  if(h&&h.indexOf("comm-")!==0){var el=document.getElementById(h);if(el)setTimeout(function(){el.scrollIntoView({behavior:(reduced||!window.__dppaNav)?"instant":"smooth"});revealInView()},30)}}
+ revealInView();
+}
+window.addEventListener("hashchange",function(){window.__dppaNav=1;route();setTimeout(revealInView,650);setTimeout(revealInView,1300)});
+$$("[data-goto-join]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();location.hash="join"})});
+$$("[data-home]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();location.hash="top"})});
+
+/* rise + revealInView（錨點直達不透明） */
+var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}})},{threshold:.08}):null;
+$$(".rise").forEach(function(el){if(io)io.observe(el);else el.classList.add("in")});
+function revealInView(){$$(".rise:not(.in)").forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add("in")})}
+revealInView();window.addEventListener("load",function(){setTimeout(revealInView,400)});
+route();setTimeout(revealInView,650);setTimeout(revealInView,1300);
+
+/* 數字跳動 3/9 */
+var counted=false;
+function countUp(){if(counted)return;counted=true;
+ $$(".stat .num").forEach(function(el){var target=+el.dataset.count,pre=el.dataset.prefix||"";
+  if(reduced){el.textContent=pre+target;return}
+  var t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1);
+   el.textContent=pre+Math.round(target*(1-Math.pow(1-p,3)));
+   if(p<1)requestAnimationFrame(step);else el.textContent=pre+target}
+  requestAnimationFrame(step)})}
+var statIO=new IntersectionObserver(function(es){if(es[0].isIntersecting){countUp();statIO.disconnect()}},{threshold:.3});
+statIO.observe($(".stats"));
+
+/* 逐字打字 39 */
+var typed=$("#typed"),full=typed.textContent;
+if(!reduced){typed.textContent="";var ti=0;var tiv=setInterval(function(){typed.textContent=full.slice(0,++ti);if(ti>=full.length)clearInterval(tiv)},90)}
+
+/* 亮點雷射 4 */
+$$(".laser").forEach(function(card){card.addEventListener("pointermove",function(e){var r=card.getBoundingClientRect();
+ card.style.setProperty("--mx",((e.clientX-r.left)/r.width*100)+"%");
+ card.style.setProperty("--my",((e.clientY-r.top)/r.height*100)+"%")})});
+
+/* 我是誰 31 */
+$$("#whoChips .chip").forEach(function(ch){ch.addEventListener("click",function(){
+ $$("#whoChips .chip").forEach(function(c){c.classList.remove("on")});ch.classList.add("on");
+ var w=ch.dataset.who;
+ $$("#svcGrid .card").forEach(function(card){card.classList.toggle("hide-card",w!=="all"&&card.dataset.who.indexOf(w)<0)})})});
+
+/* 組織架構互動 18 */
+$$("#orgMap .node").forEach(function(node){node.addEventListener("click",function(){
+ $$("#orgMap .node").forEach(function(n){n.classList.remove("sel")});node.classList.add("sel");
+ var items=node.dataset.d.split("|").map(function(x){return "<li>"+x+"</li>"}).join("");
+ $("#orgDetail").innerHTML="<h3>"+node.dataset.t+"</h3><ul>"+items+"</ul>"})});
+$("#orgImg").addEventListener("click",function(){$("#orgDialogImg").src="images/IMG-005.webp";var d=$("#orgDialog");if(d.showModal)d.showModal()});
+
+/* 委員會篩選 16（hash 記錄） */
+function applyFilter(f){
+ $$("#commChips .chip").forEach(function(c){c.classList.toggle("on",c.dataset.f===f)});
+ $$("#commGrid .card").forEach(function(card){card.classList.toggle("hide-card",f!=="all"&&card.dataset.f.indexOf(f)<0);card.classList.add("in")})}
+$$("#commChips .chip").forEach(function(ch){ch.addEventListener("click",function(){
+ applyFilter(ch.dataset.f);
+ history.replaceState(null,"",ch.dataset.f==="all"?"#committees":"#comm-"+ch.dataset.f)})});
+if(location.hash.indexOf("#comm-")===0)applyFilter(location.hash.slice(6));
+
+/* Roadmap 小人 32 */
+var stops=$$("#roadStops .stop");
+stops.forEach(function(st,idx){st.addEventListener("click",function(){
+ stops.forEach(function(s){s.classList.remove("on")});st.classList.add("on");
+ var pct=12+idx*(76/3);$("#roadFill").style.width=pct+"%";$("#walker").style.left=pct+"%"})});
+
+/* 表單 */
+$("#joinForm").addEventListener("submit",function(e){e.preventDefault();
+ var f=e.target,name=f.name.value.trim(),phone=f.phone.value.trim(),email=f.email.value.trim();
+ var err=$("#joinErr");
+ if(!name||!phone||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){err.textContent="請完整填寫姓名、手機與正確的 Email。";return}
+ err.textContent="";f.style.display="none";$("#joinOk").style.display="block";
+ $("#joinOk").scrollIntoView({behavior:reduced?"auto":"smooth",block:"center"})});
+
+/* 複製地址 */
+var cp=$("#copyAddr");
+if(cp)cp.addEventListener("click",function(){
+ var t=$("#addrText").textContent;
+ if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){cp.textContent="已複製 ✓"});
+ else cp.textContent=t});
+
+/* QR 36：連到本頁 */
+try{if(window.QRCode)new QRCode($("#qrBox"),{text:location.href.split("#")[0],width:220,height:220,colorDark:"#0c2a20",colorLight:"#ffffff"})}catch(e){}
+
+/* 回頂 19 */
+var toTop=$("#toTop");
+window.addEventListener("scroll",function(){toTop.style.display=scrollY>700?"block":"none"},{passive:true});
+toTop.addEventListener("click",function(){window.scrollTo({top:0,behavior:reduced?"auto":"smooth"})});
+
+/* 重特效休息 45：離開視口暫停 */
+var heavyOn={globe:true,trail:true};
+function watchHeavy(el,key){if(!el)return;new IntersectionObserver(function(es){heavyOn[key]=es[0].isIntersecting}).observe(el)}
+watchHeavy($("#globe"),"globe");watchHeavy($("#trail"),"trail");
+
+/* 光點地球 48 */
+(function(){var cv=$("#globe");if(!cv||reduced)return;var ctx=cv.getContext("2d");
+ function size(){cv.width=cv.clientWidth*2;cv.height=cv.clientHeight*2}size();addEventListener("resize",size);
+ var pts=[],N=520,i,phi,th;
+ for(i=0;i<N;i++){phi=Math.acos(1-2*(i+.5)/N);th=Math.PI*(1+Math.sqrt(5))*i;
+  pts.push({x:Math.sin(phi)*Math.cos(th),y:Math.cos(phi),z:Math.sin(phi)*Math.sin(th)})}
+ var rot=0;
+ (function draw(){requestAnimationFrame(draw);if(!heavyOn.globe||document.body.classList.contains("sem"))return;
+  rot+=.0022;var W=cv.width,H=cv.height,R=Math.min(W,H)*.42,cx=W/2,cy=H/2;
+  ctx.clearRect(0,0,W,H);
+  pts.forEach(function(p){var x=p.x*Math.cos(rot)-p.z*Math.sin(rot),z=p.x*Math.sin(rot)+p.z*Math.cos(rot);
+   var s=(z+1.6)/2.6,px=cx+x*R,py=cy+p.y*R;
+   ctx.beginPath();ctx.arc(px,py,2.6*s+0.6,0,7);
+   ctx.fillStyle="rgba(217,185,106,"+(0.25+0.75*s)+")";ctx.fill()});
+  ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.strokeStyle="rgba(217,185,106,.35)";ctx.lineWidth=2;ctx.stroke()})()})();
+
+/* 流光尾跡 49（深色區一處） */
+(function(){var cv=$("#trail");if(!cv||reduced)return;var ctx=cv.getContext("2d"),parts=[];
+ function size(){cv.width=cv.clientWidth;cv.height=cv.clientHeight}size();addEventListener("resize",size);
+ cv.parentElement.addEventListener("pointermove",function(e){var r=cv.getBoundingClientRect();
+  for(var i=0;i<3;i++)parts.push({x:e.clientX-r.left,y:e.clientY-r.top,vx:(Math.random()-.5)*1.6,vy:-Math.random()*1.4-.4,life:1})});
+ (function draw(){requestAnimationFrame(draw);if(!heavyOn.trail)return;
+  ctx.clearRect(0,0,cv.width,cv.height);
+  parts=parts.filter(function(p){return p.life>0});
+  parts.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.life-=.018;
+   ctx.beginPath();ctx.arc(p.x,p.y,3.2*p.life,0,7);
+   ctx.fillStyle="rgba(217,185,106,"+(p.life*.85)+")";ctx.fill()})})()})();
+
+route();
+})();
+</script>
+<script src="/static/works-form.js" defer></script>
+</body>
+</html>

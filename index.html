@@ -204,6 +204,56 @@ footer a{color:var(--gold2)}
 .fixed-foot{border-top:1px solid #ffffff33;margin-top:56px;padding-top:30px;text-align:center;display:grid;gap:8px;font-size:21px}
 .fixed-foot a{color:var(--gold2);text-decoration:none;font-weight:700}
 @media(max-width:560px){body{word-break:normal;overflow-wrap:anywhere}.hero .en{letter-spacing:.08em}.eyebrow{letter-spacing:.18em}section{padding:64px 0}.card{padding:24px}form.join{padding:24px}}
+
+/* 淺綠明亮版（對照原站：象牙米白底、霧白綠、鼠尾草綠、香檳金） */
+:root{--ink:#24382e;--deep:#2e6b52;--deep2:#4a8a6c;--gold:#b08a3e;--gold2:#c69c5c;--cream:#eef3ea;--paper:#fcfaf4;--mut:#55665c;--line:#d9e2d2}
+header{background:rgba(252,250,244,.96);color:var(--ink);box-shadow:0 2px 18px rgba(46,107,82,.12)}
+.menu a{color:var(--ink)}.menu a:hover{background:#e6efe2;color:var(--deep)}
+.burger{color:var(--deep);border-color:var(--gold)}
+@media(max-width:1020px){.menu{background:#fcfaf4}}
+#finder{background:linear-gradient(150deg,#fcfaf4,#e9f0e4);color:var(--ink)}
+#finder h2{color:var(--deep)}#finder p{color:var(--mut)!important}
+#finder button{color:var(--deep);border-color:var(--gold)}
+.hero{background:linear-gradient(100deg,#fcfaf4 25%,#e9f0e4 70%,#d7e6d4);color:var(--ink)}
+.hero .bg{opacity:.5}.hero .veil{background:linear-gradient(100deg,rgba(252,250,244,.96) 32%,rgba(233,240,228,.55) 72%,rgba(215,230,212,.25))}
+.hero h1{color:#1a2c23}.hero .claim{color:var(--deep)}.hero .sub{color:var(--mut)}
+.hero .en{color:var(--gold)}
+.btn-ghost{color:var(--deep);border-color:var(--gold);background:#ffffffcc}
+.stats{background:linear-gradient(120deg,#e9f0e4,#dfeadb);color:var(--ink)}
+.stat .num{color:var(--deep)}.stat .lab{color:var(--mut)}
+.dark{background:linear-gradient(160deg,#f2f6ee,#e3eddc);color:var(--ink)}
+.dark h2{color:#1a2c23}.dark .lead{color:var(--mut)}
+.dark .chip{background:#fff;color:var(--deep)}.dark .chip.on{background:var(--deep);color:#fff}
+.sem-hero{background:linear-gradient(150deg,#fcfaf4,#e3eddc);color:var(--ink)}
+.sem-hero h1{color:#1a2c23}.sem-hero .sub{color:var(--deep)}
+.sem-hero p{color:var(--mut)!important}
+.tag{border-color:var(--gold);color:var(--deep);background:#ffffffaa}
+table.agenda th{background:#dcead6;color:#1a2c23}
+footer{background:linear-gradient(160deg,#e9f0e4,#d7e6d4);color:var(--ink)}
+footer h3{color:#1a2c23}footer a{color:var(--deep)}
+#siteMap a{color:var(--ink)}.fixed-foot{border-top-color:#b9cdb2}
+.fixed-foot a{color:var(--gold)}
+/* 卡片配圖 */
+.card .ph-img{width:calc(100% + 64px);max-width:none;margin:-32px -32px 22px;height:210px;object-fit:cover;border-radius:22px 22px 0 0}
+.svc-card{overflow:hidden}
+.comm-card{overflow:hidden;padding:0}
+.comm-card img{width:100%;height:190px;object-fit:cover}
+.comm-card .bd{padding:24px 28px 28px}
+.card{transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(46,107,82,.18)}
+/* 組織架構：置中小格、動態 icon、hover 反應 */
+.org{justify-items:center}
+.org-row{width:100%;justify-items:center}
+.r1{grid-template-columns:1fr}
+.node{width:auto;min-width:210px;max-width:340px;text-align:center;padding:18px 26px;transition:transform .3s,box-shadow .3s,border-color .3s,background .3s}
+.node:hover{transform:translateY(-5px) scale(1.04);border-color:var(--gold);box-shadow:0 18px 36px rgba(46,107,82,.22);background:#f4f8f0}
+.node .ic{display:block;font-size:40px;line-height:1.2;transition:transform .3s}
+.node:hover .ic{transform:scale(1.25) rotate(-6deg)}
+.node.top{background:linear-gradient(140deg,#dcead6,#cfe3c8);border-color:var(--gold)}
+.node.top h3{color:#1a2c23}.node.top p{color:var(--mut)}
+.r5 .node,.r6 .node,.r9 .node{min-width:0;width:100%;max-width:none}
+.org-lab{text-align:center}
+.tasks{grid-template-columns:repeat(2,1fr)}@media(max-width:900px){.tasks{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -228,7 +278,7 @@ footer a{color:var(--gold2)}
 </header>
 <main id="homeView">
 <section class="hero" id="top" style="padding-top:150px">
-  <img class="bg" src="images/IMG-001.webp" alt="金色光線連結地球與台灣供應鏈" fetchpriority="high">
+  <img class="bg" src="https://event.bymyway.com/curated/dppa-assets/hero-real.jpg" alt="金色光線連結地球與台灣供應鏈" fetchpriority="high">
   <div class="veil"></div><canvas id="globe" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="eyebrow">DIGITAL PRODUCT PASSPORT ASSOCIATION · TAIWAN</div>
@@ -280,8 +330,8 @@ footer a{color:var(--gold2)}
   <p class="lead rise" style="margin-top:16px">這不是遙遠的倡議，而是寫進歐盟法規的市場准入條件。時程一格一格往前走，準備好的人先拿到訂單。</p>
   <div class="timeline">
     <div class="tl rise"><div class="when"><span class="nw">2024 年</span></div><h3>ESPR 生效</h3><p>歐盟《永續產品生態化設計法規》（Regulation (EU) 2024/1781）正式生效，數位產品護照成為產品資訊揭露的核心工具，後續以授權法案逐品類落地。</p></div>
-    <div class="tl rise"><div class="when"><span class="nw">2026 年 7 月 20 日</span></div><h3>DPP 登錄系統上線</h3><p>歐盟 DPP Registry 開始運作，產品識別與登錄資料集中管理；護照內容由經濟營運者或其服務商託管，標準格式由 CEN-CENELEC JTC 24 制定。</p></div>
-    <div class="tl rise"><div class="when"><span class="nw">2026 年 12 月 10 日</span></div><h3>DPP 國際交流研討會</h3><p>協會籌備會在台北國際會議中心舉辦國際交流研討會，歐盟 DPP 標準委員與德國碳管理專家（實體與線上）同台，串聯政策、產業、技術與國際夥伴。</p></div>
+    <div class="tl rise"><div class="when"><span class="nw">2026 年 7 月 20 日</span></div><span class="ic">DPP</span><h3>登錄系統上線</h3><p>歐盟 DPP Registry 開始運作，產品識別與登錄資料集中管理；護照內容由經濟營運者或其服務商託管，標準格式由 CEN-CENELEC JTC 24 制定。</p></div>
+    <div class="tl rise"><div class="when"><span class="nw">2026 年 12 月 10 日</span></div><span class="ic">DPP</span><h3>國際交流研討會</h3><p>協會籌備會在台北國際會議中心舉辦國際交流研討會，歐盟 DPP 標準委員與德國碳管理專家（實體與線上）同台，串聯政策、產業、技術與國際夥伴。</p></div>
     <div class="tl rise"><div class="when"><span class="nw">2027 年 2 月 18 日</span></div><h3>電池護照強制上路</h3><p>電動車電池、輕型交通工具電池與 <span class="nw">2 kWh</span> 以上工業電池，必須具備電池護照才能在歐盟市場流通——第一張強制護照，倒數已經開始。</p></div>
     <div class="tl rise"><div class="when"><span class="nw">2027 年起</span></div><h3>紡織、電子、鋼鐵接續納入</h3><p>ESPR 優先品類依序推進：紡織品、電子電機、鋼鐵、家具、輪胎等陸續發布授權法案，台灣主力出口產業幾乎全數在列。</p></div>
   </div>
@@ -292,10 +342,10 @@ footer a{color:var(--gold2)}
   <h2 class="rise">協會的四大任務</h2>
   <p class="lead rise" style="margin-top:16px">Four missions, one goal: making Taiwan DPP-Ready.</p>
   <div class="grid tasks">
-    <article class="card rise"><div class="no">01</div><h3>政策與國際鏈結</h3><p>建立台灣產業與歐盟政策、市場的對接窗口，與環境部、資源循環署、經濟部及國貿署等單位合作。</p></article>
-    <article class="card rise"><div class="no">02</div><h3>DPP-Ready 評鑑體系</h3><p>建立企業 DPP 導入準備度與能力評估機制，完成 DPP-Ready 評估工具與 SOP，讓種子顧問有一致的方法。</p></article>
-    <article class="card rise"><div class="no">03</div><h3>專業人才培育</h3><p>培育 DPP 與永續合規專業顧問，為產業培養懂法規又懂數據的專業人才。</p></article>
-    <article class="card rise"><div class="no">04</div><h3>產業與市場媒合</h3><p>連結台灣供應鏈、解決方案與歐洲市場需求，協助企業把合規成果轉化為市場機會。</p></article>
+    <article class="card rise"><img class="ph-img" src="https://event.bymyway.com/curated/dppa-assets/task1.jpg" alt="協會四大任務" loading="lazy"><div class="no">01</div><h3>政策與國際鏈結</h3><p>建立台灣產業與歐盟政策、市場的對接窗口，與環境部、資源循環署、經濟部及國貿署等單位合作。</p></article>
+    <article class="card rise"><img class="ph-img" src="https://event.bymyway.com/curated/dppa-assets/task2.jpg" alt="協會四大任務" loading="lazy"><div class="no">02</div><h3>DPP-Ready 評鑑體系</h3><p>建立企業 DPP 導入準備度與能力評估機制，完成 DPP-Ready 評估工具與 SOP，讓種子顧問有一致的方法。</p></article>
+    <article class="card rise"><img class="ph-img" src="https://event.bymyway.com/curated/dppa-assets/task3.jpg" alt="協會四大任務" loading="lazy"><div class="no">03</div><h3>專業人才培育</h3><p>培育 DPP 與永續合規專業顧問，為產業培養懂法規又懂數據的專業人才。</p></article>
+    <article class="card rise"><img class="ph-img" src="https://event.bymyway.com/curated/dppa-assets/task4.jpg" alt="協會四大任務" loading="lazy"><div class="no">04</div><h3>產業與市場媒合</h3><p>連結台灣供應鏈、解決方案與歐洲市場需求，協助企業把合規成果轉化為市場機會。</p></article>
   </div>
 
   <div style="margin-top:80px">
@@ -308,7 +358,7 @@ footer a{color:var(--gold2)}
       <button class="chip" data-who="pro" type="button">顧問／專業人士</button>
     </div>
     <div class="grid tasks" style="margin-top:10px" id="svcGrid">
-      <article class="card rise" data-who="brand factory"><div class="ic" style="font-size:42px">🩺</div><h3>DPP-Ready 診斷</h3><p>企業診斷與輔導：盤點供應商既有數據（多數企業其實已握有一半以上資料），找出缺口與優先順序，產出導入方案。</p></article>
+      <article class="card rise" data-who="brand factory"><img class="ph-img" src="https://event.bymyway.com/curated/dppa-assets/svc3.jpg" alt="DPP-Ready 服務" loading="lazy"><img class="ph-img" src="https://event.bymyway.com/curated/dppa-assets/svc2.jpg" alt="DPP-Ready 服務" loading="lazy"><img class="ph-img" src="https://event.bymyway.com/curated/dppa-assets/svc1.jpg" alt="DPP-Ready 服務" loading="lazy"><div class="ic" style="font-size:42px">🩺</div><h3>DPP-Ready 診斷</h3><p>企業診斷與輔導：盤點供應商既有數據（多數企業其實已握有一半以上資料），找出缺口與優先順序，產出導入方案。</p></article>
       <article class="card rise" data-who="factory pro"><div class="ic" style="font-size:42px">🎓</div><h3>課程與人才</h3><p>DPP 與法規課程規劃、專業人才培育與認證，讓團隊自己就能維護產品護照數據，不必事事外包。</p></article>
       <article class="card rise" data-who="brand pro"><div class="ic" style="font-size:42px">✈️</div><h3>海外市場對接</h3><p>歐盟市場資訊蒐集、國際活動與展會參與、夥伴關係建立，協助企業把 DPP-Ready 變成接單優勢。</p></article>
     </div>
@@ -320,31 +370,31 @@ footer a{color:var(--gold2)}
   <h2 class="rise">協會組織架構圖</h2>
   <p class="lead rise" style="margin-top:16px">點選任一格，查看該單位的職掌。Governance, execution units, industry committees and working groups — all in one map.</p>
   <div class="org" id="orgMap">
-    <div class="org-row r1"><button class="node top" type="button" data-t="會員大會" data-d="最高決策機構|審議章程與重大事項|選舉理監事"><h3>👥 會員大會</h3><p>最高決策機構</p></button></div>
+    <div class="org-row r1"><button class="node top" type="button" data-t="會員大會" data-d="最高決策機構|審議章程與重大事項|選舉理監事"><span class="ic">👥</span><h3>會員大會</h3><p>最高決策機構</p></button></div>
     <div class="org-row r3">
-      <button class="node" type="button" data-t="監事會" data-d="監督會務與財務|稽核與內部控制"><h3>🔍 監事會</h3><p>監督會務與財務</p></button>
-      <button class="node" type="button" data-t="理事會" data-d="決策與業務推動|制定發展策略"><h3>👥 理事會</h3><p>決策與業務推動</p></button>
-      <button class="node" type="button" data-t="顧問團" data-d="政策諮詢與國際合作|產業發展與技術指導"><h3>🤝 顧問團</h3><p>政策諮詢與國際合作</p></button>
+      <button class="node" type="button" data-t="監事會" data-d="監督會務與財務|稽核與內部控制"><span class="ic">🔍</span><h3>監事會</h3><p>監督會務與財務</p></button>
+      <button class="node" type="button" data-t="理事會" data-d="決策與業務推動|制定發展策略"><span class="ic">👥</span><h3>理事會</h3><p>決策與業務推動</p></button>
+      <button class="node" type="button" data-t="顧問團" data-d="政策諮詢與國際合作|產業發展與技術指導"><span class="ic">🤝</span><h3>顧問團</h3><p>政策諮詢與國際合作</p></button>
     </div>
-    <div class="org-row r1"><button class="node top" type="button" data-t="秘書長" data-d="統籌會務運作|推動執行與資源整合"><h3>🧭 秘書長</h3><p>統籌會務運作・推動執行與資源整合</p></button></div>
+    <div class="org-row r1"><button class="node top" type="button" data-t="秘書長" data-d="統籌會務運作|推動執行與資源整合"><span class="ic">🧭</span><h3>秘書長</h3><p>統籌會務運作・推動執行與資源整合</p></button></div>
     <div class="org-lab">執行單位 EXECUTION UNITS</div>
     <div class="org-row r5">
-      <button class="node" type="button" data-t="會務組" data-d="會員管理|會議與活動規劃|公關與對外聯繫|文件與行政庶務"><h3>🗂️ 會務組</h3><p>會員管理・活動規劃</p></button>
-      <button class="node" type="button" data-t="財務組" data-d="財務規劃與管理|會費收支管理|專案預算控管|財務報表與稽核作業"><h3>🗄️ 財務組</h3><p>財務規劃・預算控管</p></button>
-      <button class="node" type="button" data-t="課程培訓組" data-d="DPP 與法規課程規劃|專業人才培育|講師與教材管理|認證制度推動"><h3>🎓 課程培訓組</h3><p>DPP 課程・人才培育</p></button>
-      <button class="node" type="button" data-t="企業輔導組" data-d="企業診斷與輔導|DPP-Ready 評估|導入方案規劃與執行|案例彙整與成果追蹤"><h3>🏢 企業輔導組</h3><p>企業診斷・DPP-Ready 評估</p></button>
-      <button class="node" type="button" data-t="國際市場行銷組" data-d="國際合作與夥伴關係|歐盟市場資訊蒐集|國際活動與展會參與|市場推廣與品牌行銷"><h3>🌍 國際市場行銷組</h3><p>國際合作・歐盟市場資訊</p></button>
+      <button class="node" type="button" data-t="會務組" data-d="會員管理|會議與活動規劃|公關與對外聯繫|文件與行政庶務"><span class="ic">🗂️</span><h3>會務組</h3><p>會員管理・活動規劃</p></button>
+      <button class="node" type="button" data-t="財務組" data-d="財務規劃與管理|會費收支管理|專案預算控管|財務報表與稽核作業"><span class="ic">🗄️</span><h3>財務組</h3><p>財務規劃・預算控管</p></button>
+      <button class="node" type="button" data-t="課程培訓組" data-d="DPP 與法規課程規劃|專業人才培育|講師與教材管理|認證制度推動"><span class="ic">🎓</span><h3>課程培訓組</h3><p>DPP 課程・人才培育</p></button>
+      <button class="node" type="button" data-t="企業輔導組" data-d="企業診斷與輔導|DPP-Ready 評估|導入方案規劃與執行|案例彙整與成果追蹤"><span class="ic">🏢</span><h3>企業輔導組</h3><p>企業診斷・DPP-Ready 評估</p></button>
+      <button class="node" type="button" data-t="國際市場行銷組" data-d="國際合作與夥伴關係|歐盟市場資訊蒐集|國際活動與展會參與|市場推廣與品牌行銷"><span class="ic">🌍</span><h3>國際市場行銷組</h3><p>國際合作・歐盟市場資訊</p></button>
     </div>
     <div class="org-lab">產業委員會 INDUSTRY COMMITTEES</div>
     <div class="org-row r9" id="orgCommittees"></div>
     <div class="org-lab">專案工作小組 WORKING GROUPS</div>
     <div class="org-row r6">
-      <button class="node" type="button" data-t="法規研究小組" data-d="ESPR・CBAM・PPWR 法規追蹤與解讀|協助會員掌握歐盟新制時程"><h3>📜 法規研究小組</h3><p>（ESPR・CBAM・PPWR）</p></button>
-      <button class="node" type="button" data-t="數據標準與技術小組" data-d="DPP 數據與系統整合|資料格式與互通性研究"><h3>🗄️ 數據標準與技術小組</h3><p>（DPP 數據與系統整合）</p></button>
-      <button class="node" type="button" data-t="認證評估小組" data-d="DPP-Ready 評鑑制度|企業準備度評估標準"><h3>🛡️ 認證評估小組</h3><p>（DPP-Ready 評鑑）</p></button>
-      <button class="node" type="button" data-t="國際合作小組" data-d="歐盟機構・技術夥伴連結|國際交流活動推動"><h3>🤝 國際合作小組</h3><p>（歐盟機構・技術夥伴）</p></button>
-      <button class="node" type="button" data-t="產業創新小組" data-d="示範專案・新應用開發|跨產業創新案例"><h3>💡 產業創新小組</h3><p>（示範專案・新應用）</p></button>
-      <button class="node" type="button" data-t="標準與政策小組" data-d="國內外標準連結|政策建議與產業發聲"><h3>👥 標準與政策小組</h3><p>（國內外標準連結）</p></button>
+      <button class="node" type="button" data-t="法規研究小組" data-d="ESPR・CBAM・PPWR 法規追蹤與解讀|協助會員掌握歐盟新制時程"><span class="ic">📜</span><h3>法規研究小組</h3><p>（ESPR・CBAM・PPWR）</p></button>
+      <button class="node" type="button" data-t="數據標準與技術小組" data-d="DPP 數據與系統整合|資料格式與互通性研究"><span class="ic">🗄️</span><h3>數據標準與技術小組</h3><p>（DPP 數據與系統整合）</p></button>
+      <button class="node" type="button" data-t="認證評估小組" data-d="DPP-Ready 評鑑制度|企業準備度評估標準"><span class="ic">🛡️</span><h3>認證評估小組</h3><p>（DPP-Ready 評鑑）</p></button>
+      <button class="node" type="button" data-t="國際合作小組" data-d="歐盟機構・技術夥伴連結|國際交流活動推動"><span class="ic">🤝</span><h3>國際合作小組</h3><p>（歐盟機構・技術夥伴）</p></button>
+      <button class="node" type="button" data-t="產業創新小組" data-d="示範專案・新應用開發|跨產業創新案例"><span class="ic">💡</span><h3>產業創新小組</h3><p>（示範專案・新應用）</p></button>
+      <button class="node" type="button" data-t="標準與政策小組" data-d="國內外標準連結|政策建議與產業發聲"><span class="ic">👥</span><h3>標準與政策小組</h3><p>（國內外標準連結）</p></button>
     </div>
   </div>
   <div id="orgDetail" aria-live="polite"><h3>會員大會</h3><ul><li>最高決策機構</li><li>審議章程與重大事項</li><li>選舉理監事</li></ul></div>
@@ -596,8 +646,8 @@ var PARTNERS=[
    {n:"SmartFlowX 智通達機童科技",url:"https://smartflowx.com/",img:"https://storage.helloreaddy.io/project_files/f5affc7a-cd9a-463b-9e9f-edce3c89e927/b9ec11c1-9045-4cf0-86e0-c0be598b914f_compressed_SmartFlowX___.webp"}]}];
 
 /* 產業委員會卡＋組織圖格 */
-$("#commGrid").innerHTML=COMMITTEES.map(function(c){return '<article class="card rise" data-f="'+c.f+'"><div class="ic" style="font-size:42px">'+c.i+'</div><h3>'+c.n+'</h3><p>'+c.d+'</p></article>'}).join("");
-$("#orgCommittees").innerHTML=COMMITTEES.map(function(c){return '<button class="node" type="button" data-t="'+c.n+'" data-d="'+c.d+'"><h3>'+c.i+" "+c.n+'</h3></button>'}).join("");
+$("#commGrid").innerHTML=COMMITTEES.map(function(c,idx){return '<article class="card comm-card rise" data-f="'+c.f+'"><img src="https://event.bymyway.com/curated/dppa-assets/comm'+(idx+1)+'.jpg" alt="'+c.n+'" loading="lazy"><div class="bd"><h3>'+c.i+" "+c.n+'</h3><p>'+c.d+'</p></div></article>'}).join("");
+$("#orgCommittees").innerHTML=COMMITTEES.map(function(c){return '<button class="node" type="button" data-t="'+c.n+'" data-d="'+c.d+'"><span class="ic">'+c.i+'</span><h3>'+c.n+'</h3></button>'}).join("");
 /* 講者卡（51 閃光骨架） */
 $("#speakerGrid").innerHTML=SPEAKERS.map(function(s){
  var ph=s.img?'<div class="skel"></div><img src="'+s.img+'" alt="'+s.n+'" loading="lazy" onload="this.previousElementSibling.remove()" onerror="this.remove()">':'<div class="init">'+s.init+"</div>";
